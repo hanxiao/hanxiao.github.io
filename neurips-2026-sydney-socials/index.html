@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeurIPS 2026 Sydney Socials · Han Xiao</title>
+<meta name="description" content="Every side event, party, dinner and reception around NeurIPS 2026 in Sydney, 6-12 December, with live registration status and access rules. Filter by day, access and availability.">
+<meta name="author" content="Han Xiao">
+<link rel="canonical" href="https://hanxiao.io/neurips-2026-sydney-socials/">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="%231a1a1a"/><text x="16" y="23" font-family="monospace" font-size="19" font-weight="bold" fill="white" text-anchor="middle">N</text></svg>'>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Han Xiao">
+<meta property="og:url" content="https://hanxiao.io/neurips-2026-sydney-socials/">
+<meta property="og:title" content="NeurIPS 2026 Sydney Socials">
+<meta property="og:description" content="166 side events, parties, dinners and receptions around NeurIPS 2026 in Sydney, with live registration status and access rules.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@hxiao">
+<script>
+(function(){try{var m=localStorage.getItem('ns26-theme')||'auto';var d=m==='dark'||(m==='auto'&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();
+</script>
+<style>
+:root{
+  --bg:#ffffff; --ink:#1a1a1a; --soft:rgba(26,26,26,.60); --faint:rgba(26,26,26,.34);
+  --line:rgba(26,26,26,.14); --line-strong:#1a1a1a; --wash:rgba(26,26,26,.045);
+  --mono:"SF Mono",ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+}
+:root[data-theme="dark"]{
+  --bg:#0c0c0c; --ink:#e8e8e8; --soft:rgba(232,232,232,.62); --faint:rgba(232,232,232,.34);
+  --line:rgba(232,232,232,.16); --line-strong:#e8e8e8; --wash:rgba(232,232,232,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--ink);font-family:var(--mono);
+  font-size:12.5px;line-height:1.5;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+
+/* ---------- header ---------- */
+header{padding:26px 0 18px;border-bottom:1px solid var(--line-strong)}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+h1{font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
+h1 .dim{color:var(--faint);font-weight:400}
+.meta{margin-top:7px;font-size:11px;color:var(--soft);letter-spacing:.02em}
+.meta b{font-weight:600;color:var(--ink)}
+.meta span+span:before{content:"·";margin:0 7px;color:var(--faint)}
+
+.theme{display:flex;border:1px solid var(--line-strong);border-radius:2px;overflow:hidden;flex:none}
+.theme button{
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;
+  background:transparent;color:var(--soft);border:0;border-left:1px solid var(--line);
+  padding:5px 9px;cursor:pointer;
+}
+.theme button:first-child{border-left:0}
+.theme button:hover{color:var(--ink);background:var(--wash)}
+.theme button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+/* ---------- controls ---------- */
+.controls{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0 10px}
+.searchrow{display:flex;gap:10px;align-items:center}
+#q{
+  flex:1;min-width:0;font-family:var(--mono);font-size:12.5px;color:var(--ink);
+  background:transparent;border:1px solid var(--line-strong);border-radius:2px;
+  padding:7px 10px;outline:none;
+}
+#q::placeholder{color:var(--faint)}
+#q:focus{box-shadow:2px 2px 0 var(--ink)}
+.count{font-size:11px;color:var(--soft);white-space:nowrap;font-variant-numeric:tabular-nums}
+.count b{color:var(--ink);font-weight:600}
+
+.groups{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:10px}
+.group{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.glabel{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-right:2px}
+.chip{
+  font-family:var(--mono);font-size:11px;color:var(--soft);background:transparent;
+  border:1px solid var(--line);border-radius:2px;padding:3px 8px;cursor:pointer;
+  font-variant-numeric:tabular-nums;
+}
+.chip:hover{color:var(--ink);border-color:var(--soft)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chip i{font-style:normal;opacity:.5;margin-left:5px;font-size:10px}
+
+/* ---------- table ---------- */
+table{width:100%;border-collapse:collapse;margin-top:4px}
+thead th{
+  position:sticky;top:var(--ctrl-h,96px);z-index:15;background:var(--bg);
+  text-align:left;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+  font-weight:400;padding:10px 10px 7px;border-bottom:1px solid var(--line);
+}
+tr.dayrow>td{
+  padding:22px 10px 8px;border-bottom:1px solid var(--line-strong);
+  font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);
+}
+tr.dayrow>td b{color:var(--ink);font-weight:600}
+tr.dayrow>td span{float:right;color:var(--faint)}
+tr.ev>td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.ev:hover>td{background:var(--wash)}
+td.time{width:74px;font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap;padding-top:10px}
+td.time b{color:var(--ink);font-weight:600}
+td.ev-cell{width:auto}
+.title{font-weight:600;letter-spacing:-.005em}
+.title .arrow{color:var(--faint);margin-left:6px;font-weight:400}
+tr.ev:hover .arrow{color:var(--ink)}
+.host{color:var(--soft);font-size:11.5px;margin-top:1px}
+td.venue{width:26%;color:var(--soft);font-size:11.5px;padding-top:10px}
+td.access{width:96px;padding-top:10px}
+td.status{width:96px;padding-top:10px;font-size:11.5px;white-space:nowrap}
+.pill{
+  display:inline-block;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;
+  border:1px solid var(--line-strong);border-radius:2px;padding:1px 6px;color:var(--ink);
+}
+.pill.open{border-style:solid}
+.pill.approval{background:var(--wash);border-color:var(--line)}
+.pill.invite{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pill.form{border-style:dashed;border-color:var(--soft)}
+.pill.official{border-style:dotted;border-color:var(--soft);color:var(--soft)}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.dot.spots{background:var(--ink)}
+.dot.full{background:var(--faint)}
+.dot.waitlist{background:transparent;border:1px solid var(--ink)}
+.st-full{color:var(--soft)}
+.st-waitlist{color:var(--soft)}
+
+.empty{padding:60px 10px;text-align:center;color:var(--faint)}
+
+/* ---------- footer ---------- */
+footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line-strong);color:var(--soft);font-size:11px;line-height:1.75}
+footer h2{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);font-weight:400;margin-bottom:8px}
+footer p{margin-bottom:7px;max-width:760px}
+footer code{color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 4px}
+.legend span{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--soft)}
+
+@media (max-width:820px){
+  .wrap{padding:0 14px 60px}
+  h1{font-size:16px}
+  .top{flex-direction:column;gap:12px}
+  h1 .dim{display:none}
+  .theme{align-self:flex-start}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tr.dayrow>td{padding:20px 2px 6px}
+  tr.ev{position:relative;padding:10px 2px 11px;border-bottom:1px solid var(--line);display:grid;
+        grid-template-columns:52px 1fr auto;column-gap:10px;row-gap:2px}
+  tr.ev>td{border:0;padding:0;width:auto}
+  tr.ev:hover>td{background:transparent}
+  td.time{grid-row:1;grid-column:1;font-size:11.5px;padding-top:1px}
+  td.ev-cell{grid-row:1;grid-column:2}
+  td.access{grid-row:1;grid-column:3;text-align:right;padding-top:1px}
+  td.venue{grid-row:2;grid-column:2;width:auto;font-size:11px}
+  td.status{grid-row:3;grid-column:2;font-size:11px}
+  .title{font-size:12.5px;line-height:1.35}
+  .host{font-size:11px}
+  .count{display:block;width:100%;font-size:10.5px;margin-top:2px}
+  .searchrow{flex-wrap:wrap}
+  .groups{gap:8px 14px}
+  .group{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:1px;
+         mask-image:linear-gradient(to right,#000 86%,transparent)}
+  .group::-webkit-scrollbar{display:none}
+  .glabel{position:sticky;left:0;background:var(--bg);padding-right:6px;z-index:2}
+  .chip{flex:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div>
+      <h1>NeurIPS 2026 Sydney Socials <span class="dim">/ 166 events</span></h1>
+      <div class="meta">
+        <span>6–12 December 2026</span>
+        <span>ICC Sydney</span>
+        <span>registration checked <b>1 Dec, 16:52 AEDT</b></span>
+      </div>
+    </div>
+    <div class="theme" role="group" aria-label="Theme">
+      <button data-theme-set="auto" aria-pressed="false">auto</button>
+      <button data-theme-set="light" aria-pressed="false">light</button>
+      <button data-theme-set="dark" aria-pressed="false">dark</button>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="searchrow">
+    <input id="q" type="text" placeholder="Search event, host, venue…   / to focus" autocomplete="off" spellcheck="false" aria-label="Search events">
+    <div class="count" id="count"></div>
+  </div>
+  <div class="groups">
+    <div class="group" id="g-day"><span class="glabel">Day</span></div>
+    <div class="group" id="g-access"><span class="glabel">Access</span></div>
+    <div class="group" id="g-status"><span class="glabel">Availability</span></div>
+  </div>
+</div>
+
+<table id="tbl">
+  <thead>
+    <tr>
+      <th scope="col">Time</th>
+      <th scope="col">Event</th>
+      <th scope="col">Venue</th>
+      <th scope="col">Access</th>
+      <th scope="col">Availability</th>
+    </tr>
+  </thead>
+  <tbody id="body"></tbody>
+</table>
+
+<footer>
+  <h2>How to read this</h2>
+  <div class="legend">
+    <span><span class="pill open">open</span> register, no approval</span>
+    <span><span class="pill approval">approval</span> request to join, host decides</span>
+    <span><span class="pill invite">invite</span> invitation or private channel</span>
+    <span><span class="pill form">form</span> off-Luma form or Partiful</span>
+    <span><span class="pill official">badge</span> NeurIPS program, badge only</span>
+  </div>
+  <p>Every row was opened on the event's own page on 1 December 2026 and the registration state read from it. Names, times and venues come from the host page, not from an aggregator. Where a host keeps the address until approval, the venue says so.</p>
+  <p>Sources: the <code>NeurIPS Sydney</code> calendar on Luma, <code>neurips-sydney-2026.netlify.app</code>, the <code>qrsntu.org</code> socials guide, and the hosts' own sites. Unofficial list. Places fill up and pages close early, so confirm on the event page before you plan around it.</p>
+  <p>Built by <a href="https://hanxiao.io/" style="text-decoration:underline;text-underline-offset:2px">Han Xiao</a>.</p>
+</footer>
+
+</div>
+
+<script type="application/json" id="data">[{"d":4,"s":"08:00","e":"09:30","t":"Minds and Machines: People + Artificial General Intelligence","h":"UNSW Engineering","v":"Hilton Sydney CBD","a":"form","st":"open","l":null,"g":null,"u":"https://www.eventbrite.com.au/e/minds-and-machines-people-artificial-general-intelligence-tickets-2004932435887","wl":0},{"d":4,"s":"08:00","e":"09:30","t":"Sydney Founder Breakfast - hosted by Lightspeed and OpenAI","h":"Lightspeed Venture Partners and OpenAI","v":"Sydney","a":"approval","st":"spots","l":25,"g":0,"u":"https://luma.com/eklalj9k","wl":0},{"d":4,"s":"18:00","e":"","t":"G-Research Pub Quiz Sydney","h":"G-Research","v":"Sydney","a":"invite","st":"closed","l":null,"g":null,"u":"https://share-eu1.hsforms.com/15RTwhUGhTa-bn28g-Ttztw2b8apt","wl":0},{"d":5,"s":"10:00","e":"21:00","t":"Alloy Robotics | OpenAI Physical AI Hackathon","h":"Alloy Robotics, OpenAI and Cloudflare","v":"Address on approval","a":"approval","st":"full","l":0,"g":150,"u":"https://luma.com/0q4dr875","wl":1},{"d":5,"s":"15:30","e":"18:00","t":"MedTech After Hours","h":"NextGen Ventures and Nexus","v":"Smoke Bar","a":"approval","st":"spots","l":20,"g":0,"u":"https://luma.com/sno3s9bv","wl":0},{"d":5,"s":"18:00","e":"22:00","t":"NeurIPS Board Games Night with Poindexter Labs & EvalEval Coalition","h":"Poindexter Labs and the EvalEval Coalition","v":"PARKROYAL Darling Harbour","a":"approval","st":"spots","l":49,"g":11,"u":"https://luma.com/pg7rhhp4","wl":0},{"d":5,"s":"","e":"","t":"The Neural Democratisation of AI","h":"Michael Bain, Avinash Singh and Allan McCay","v":"University of Technology Sydney","a":"form","st":"open","l":null,"g":null,"u":"https://docs.google.com/forms/d/e/1FAIpQLSf_0_gCO-NADgnR0PBMzzxedcMHcCKeMmLh_5HFY5CUDqeZAw/viewform","wl":0},{"d":6,"s":"05:00","e":"08:00","t":"NeurIPS Beach Trip","h":"Gabriella Baris","v":"Coogee Beach, Coogee NSW","a":"approval","st":"open","l":null,"g":47,"u":"https://luma.com/43lncdwh","wl":0},{"d":6,"s":"08:00","e":"20:00","t":"NeurIPS 2026 Meetup","h":"Nicholas Qi","v":"Online","a":"approval","st":"open","l":null,"g":759,"u":"https://luma.com/bafr55ap","wl":0},{"d":6,"s":"09:00","e":"17:00","t":"Frontier AI @ Sydney Workshop","h":"Qi Wu, Liang Zheng and Chang Xu","v":"The University of Sydney, Camperdown NSW 2050","a":"open","st":"full","l":0,"g":54,"u":"https://luma.com/pfmmyk7q","wl":1},{"d":6,"s":"11:00","e":"22:00","t":"Meet with Modal at NeurIPS Sydney '26","h":"Modal","v":"ICC Sydney, 14 Darling Dr, Sydney 2000","a":"invite","st":"closed","l":null,"g":0,"u":"https://luma.com/gmu7e559","wl":0},{"d":6,"s":"16:30","e":"17:30","t":"PauseAI Social Catch up @ NeurIPS Sydney","h":"PauseAI","v":"Darling Harbour Reflection Pools, Sydney 2000","a":"open","st":"open","l":null,"g":141,"u":"https://luma.com/6ridtv1g","wl":0},{"d":6,"s":"","e":"","t":"Invitation to meet VinUniversity in NeurIPS","h":"VinUniversity","v":"Sydney","a":"form","st":"open","l":null,"g":null,"u":"https://forms.cloud.microsoft/r/CQ2qJgFL8i","wl":0},{"d":7,"s":"07:00","e":"11:30","t":"5km a day @ NeurIPS Sydney","h":"Hannah Bull","v":"Tumbalong Park","a":"open","st":"full","l":0,"g":42,"u":"https://luma.com/m08mjsfm","wl":1},{"d":7,"s":"08:00","e":"17:00","t":"Global South AI Workshop","h":"Global South AI","v":"ICC Sydney","a":"official","st":"open","l":null,"g":null,"u":"https://sites.google.com/view/globalsouthai-neurips26/home","wl":0},{"d":7,"s":"08:00","e":"17:00","t":"LatinX in AI Workshop","h":"LatinX in AI","v":"Parkside 2, ICC Sydney","a":"official","st":"open","l":null,"g":null,"u":"https://www.latinxinai.org/neurips-2026","wl":0},{"d":7,"s":"08:00","e":"09:00","t":"Matcha Monday: NeurIPS","h":"Matcha Monday","v":"Parami, Shop 101/21 Alberta St, Sydney 2000","a":"open","st":"full","l":0,"g":175,"u":"https://luma.com/7nna36rn","wl":1},{"d":7,"s":"08:15","e":"10:30","t":"Prior Open: Pickleball & Rooftop Breakfast at NeurIPS Sydney","h":"Prior Labs","v":"Darling Harbour · on approval","a":"approval","st":"spots","l":247,"g":0,"u":"https://luma.com/ukrmazgm","wl":0},{"d":7,"s":"09:00","e":"17:00","t":"DREAM 2026: Disease Reasoning, Experimentation and Modelling","h":"Garvan Institute of Medical Research","v":"Garvan Institute of Medical Research, Darlinghurst","a":"open","st":"open","l":null,"g":null,"u":"https://ai-dream-workshop.github.io/dream2026","wl":0},{"d":7,"s":"12:30","e":"15:30","t":"The Frontier Table: NeurIPS Sydney","h":"Modal","v":"Sydney","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/modal-7oai","wl":0},{"d":7,"s":"13:00","e":"17:00","t":"Indigenous in AI","h":"NeurIPS","v":"C2.5 - C2.6","a":"official","st":"open","l":null,"g":null,"u":"https://neurips.cc/virtual/2026/loc/sydney/180256","wl":0},{"d":7,"s":"14:45","e":"18:30","t":"Australia–Korea AI Workshop, UNSW | Session 3 - Startup Pitches + Networking Refreshments","h":"UNSW AI Institute with KAIST, the Australia–Korea Business Council and UNSW Founders","v":"Michael Crouch Innovation Centre","a":"approval","st":"spots","l":29,"g":51,"u":"https://luma.com/6903faeb","wl":0},{"d":7,"s":"16:00","e":"18:00","t":"Beyond The Boundary: NeurIPS SCG Tour","h":"Metaphi AI","v":"Sydney Cricket Ground","a":"approval","st":"full","l":0,"g":25,"u":"https://luma.com/ktnhqpfc","wl":1},{"d":7,"s":"16:00","e":"17:00","t":"NeurIPS Security coffee","h":"Nat","v":"Haymarket","a":"open","st":"open","l":null,"g":42,"u":"https://luma.com/zzc36ek3","wl":0},{"d":7,"s":"17:00","e":"20:00","t":"Prolific NeurIPS: Rooftop Welcome Party","h":"Prolific","v":"Address on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/prolific-meub","wl":0},{"d":7,"s":"17:30","e":"20:00","t":"The State of Frontier AI Evaluation and Red Teaming","h":"Gradient Institute and FAR.AI","v":"IAG, Sydney","a":"approval","st":"full","l":0,"g":219,"u":"https://luma.com/h88d5x3l","wl":1},{"d":7,"s":"17:30","e":"19:00","t":"Welcome Reception","h":"NeurIPS","v":"ICC Sydney","a":"official","st":"open","l":null,"g":null,"u":"https://neurips.cc/virtual/2026/loc/sydney/180654","wl":0},{"d":7,"s":"18:00","e":"21:00","t":"NeurIPS 2026 Warm Up at Machine Hall","h":"Blackbird, Baseten and Skip Capital","v":"Machine Hall, Sydney CBD","a":"approval","st":"spots","l":131,"g":0,"u":"https://luma.com/sbcd7naa","wl":0},{"d":7,"s":"18:00","e":"21:30","t":"Reactor & NVIDIA NeurIPS Happy Hour","h":"Reactor and NVIDIA","v":"Vogue Cafe Sydney","a":"approval","st":"open","l":null,"g":204,"u":"https://luma.com/dobo4fx0","wl":0},{"d":7,"s":"18:00","e":"21:30","t":"Second Group Live at NeurIPS Sydney","h":"Second Group, in partnership with Liquid AI","v":"Barangaroo NSW 2000","a":"approval","st":"spots","l":172,"g":0,"u":"https://luma.com/yodvbv6s","wl":0},{"d":7,"s":"18:00","e":"19:30","t":"Vinci Synthesis: A Dinner in Sydney","h":"Vinci","v":"NEL Restaurant, Sydney","a":"approval","st":"spots","l":18,"g":0,"u":"https://luma.com/ckhlhg64","wl":0},{"d":7,"s":"18:00","e":"21:00","t":"Whispers: An Interactive Screening at Sydney Opera House","h":"Pickford, MiniMax, GMI Cloud","v":"Sydney Opera House, Bennelong Point, Sydney 2000","a":"approval","st":"full","l":0,"g":207,"u":"https://luma.com/a1lzm56r","wl":1},{"d":7,"s":"18:30","e":"21:30","t":"NeurIPS Harbourside Happy Hour","h":"Snorkel AI","v":"Address on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/9zsvgnqs","wl":0},{"d":7,"s":"19:00","e":"22:00","t":"Cafe Compute @ NeurIPS","h":"Cerebras and OpenAI","v":"Address on approval","a":"approval","st":"spots","l":934,"g":0,"u":"https://luma.com/cafeneurips","wl":0},{"d":7,"s":"19:00","e":"","t":"Dinner Meetup","h":"Sakana AI","v":"Address on approval","a":"invite","st":"closed","l":null,"g":null,"u":"https://docs.google.com/forms/d/e/1FAIpQLSeWzJDnqiqcJmyiaAyLgM9AVyCmlJPgGKd2rH-G0gODr6cHGA/viewform","wl":0},{"d":7,"s":"19:00","e":"22:00","t":"NeurIPS with Neara","h":"Neara","v":"Sydney","a":"approval","st":"full","l":0,"g":0,"u":"https://luma.com/kay4x9to","wl":1},{"d":7,"s":"19:00","e":"21:00","t":"Reward Snacking Vol. 5 : NeurIPS","h":"Abundant","v":"Haymarket","a":"approval","st":"spots","l":2,"g":0,"u":"https://luma.com/qhew0usb","wl":0},{"d":7,"s":"19:30","e":"21:30","t":"Kinetic x ML4H: Healthcare Dinner","h":"Kinetic Systems","v":"Circular Quay · on approval","a":"approval","st":"full","l":0,"g":0,"u":"https://luma.com/syy0ezx7","wl":1},{"d":7,"s":"","e":"","t":"7th Muslims in ML Workshop","h":"Muslims in ML","v":"ICC Sydney","a":"official","st":"open","l":null,"g":null,"u":"https://www.musiml.org/events/2026-NeurIPS/index.html","wl":0},{"d":8,"s":"06:30","e":"08:30","t":"GSA Run Club + Breakfast","h":"GSA Capital","v":"PUMPHOUSE SYDNEY","a":"open","st":"full","l":0,"g":0,"u":"https://luma.com/wqzadgwl","wl":1},{"d":8,"s":"08:00","e":"17:00","t":"Curation Café @ NeurIPS","h":"DatologyAI and Modal","v":"Haymarket · on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/ak9n0yar","wl":0},{"d":8,"s":"09:00","e":"17:00","t":"WiML Workshop","h":"Women in Machine Learning","v":"ICC Sydney, 14 Darling Dr, Sydney 2000","a":"open","st":"open","l":null,"g":304,"u":"https://luma.com/4qq0pvil","wl":0},{"d":8,"s":"10:30","e":"13:30","t":"Alterra Labs: NeurIPS Brunch","h":"Alterra Labs","v":"Darling Harbour · on approval","a":"approval","st":"spots","l":114,"g":16,"u":"https://luma.com/q5nxwdpv","wl":0},{"d":8,"s":"12:00","e":"14:30","t":"Bring Your Agents. S.Space Meetup at NeurIPS 2026","h":"AG2","v":"100 Murray St, Sydney 2000","a":"approval","st":"spots","l":100,"g":0,"u":"https://luma.com/s0rypi3u","wl":0},{"d":8,"s":"12:00","e":"14:00","t":"Lunch with Ricursive Intelligence × Felicis","h":"Ricursive Intelligence and Felicis","v":"El Corte – Argentinian Steakhouse Darling Harbour","a":"open","st":"full","l":0,"g":11,"u":"https://luma.com/8vzrajcx","wl":1},{"d":8,"s":"12:15","e":"13:30","t":"Tin Alley Ventures x UniMelb @NeurIPS | Lunch","h":"Tin Alley Ventures and University of Melbourne","v":"Sydney","a":"approval","st":"spots","l":6,"g":0,"u":"https://luma.com/cxmd4hri","wl":0},{"d":8,"s":"14:00","e":"17:00","t":"Ant Group NeurIPS Coffee Chat","h":"Ant Group","v":"Sydney","a":"invite","st":"closed","l":null,"g":null,"u":"https://www.xiaohongshu.com/explore/6b07910f000000002a02cbb7","wl":0},{"d":8,"s":"17:00","e":"23:00","t":"NeurIPS 2026 Sydney Bar Crawl: AI in Consumer Retail (Dec 9)","h":"Justin Law","v":"Host lists 8 Dec in the schedule and 9 Dec in the title. Confirm before booking.","a":"approval","st":"spots","l":200,"g":0,"u":"https://luma.com/cz1ckav2","wl":0},{"d":8,"s":"17:00","e":"20:00","t":"Training & Agent Efficiency: a Snowflake NeurIPS Mixer","h":"Snowflake","v":"Darling Harbour · on approval","a":"approval","st":"open","l":null,"g":76,"u":"https://luma.com/rnp5zv8q","wl":0},{"d":8,"s":"17:30","e":"20:30","t":"AI Talent Meetup · 人才晚宴","h":"机器之心 and Beijing Zhongguancun Academy","v":"Near ICC Sydney","a":"invite","st":"closed","l":null,"g":null,"u":"https://www.xiaohongshu.com/explore/6afab6ef000000001802a380","wl":0},{"d":8,"s":"17:30","e":"20:30","t":"An Exclusive Evening with Dscout at NeurIPS","h":"Dscout","v":"Santa Catarina: Oaxacan Restaurant & Mezcal Bar Sydney","a":"approval","st":"full","l":0,"g":0,"u":"https://luma.com/3ec9esd3","wl":1},{"d":8,"s":"17:30","e":"20:00","t":"Atlassian AI Talks: Sydney","h":"Atlassian and AI Engineer Sydney","v":"New South Wales","a":"approval","st":"spots","l":123,"g":2,"u":"https://luma.com/x3uqcp5l","wl":0},{"d":8,"s":"17:30","e":"20:30","t":"Codex Build Night with AWS and OpenAI","h":"OpenAI and AWS","v":"Address on approval","a":"approval","st":"spots","l":30,"g":0,"u":"https://luma.com/codexbuildnight-dec26","wl":0},{"d":8,"s":"17:30","e":"20:30","t":"Mercor NeurIPS Sydney Harbour Cruise","h":"Mercor","v":"Convention Wharf, Darling Harbour","a":"approval","st":"spots","l":200,"g":0,"u":"https://luma.com/hjihxp09","wl":0},{"d":8,"s":"17:30","e":"23:00","t":"Prolific NeurIPS: Climb the Sydney Harbour Bridge x AI Networking","h":"Prolific","v":"The Rocks · on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/prolific-neurips-2026-bridge-climb","wl":0},{"d":8,"s":"18:00","e":"21:00","t":"Appen x SubQ: Open Mic, Open Bar","h":"Appen","v":"Address on approval","a":"approval","st":"spots","l":333,"g":667,"u":"https://luma.com/whdzlte4","wl":0},{"d":8,"s":"18:00","e":"22:00","t":"Breakthrough Island: for researchers building the next generation of open source","h":"Together AI and NVIDIA","v":"Address on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/breakthroughisland-neurips","wl":0},{"d":8,"s":"18:00","e":"21:00","t":"CNCF, PyTorch and AAIF Evening Reception @ NeurIPS","h":"PyTorch Foundation, CNCF and Agentic AI Foundation","v":"Darling Pavilion, Darling Harbour","a":"form","st":"open","l":null,"g":null,"u":"https://pytorch.org/event/cncf-pytorch-aaif-evening-reception/","wl":0},{"d":8,"s":"18:00","e":"21:00","t":"Dead Reckoning: NeurIPS Happy Hour for Researchers Navigating Without Ground Truth","h":"ReasonCore","v":"Australian National Maritime Museum","a":"approval","st":"spots","l":18,"g":82,"u":"https://luma.com/z2yusp2k","wl":0},{"d":8,"s":"18:00","e":"21:00","t":"Dinner with Ramp Labs [@ NeurIPS]","h":"Ramp","v":"Surry Hills","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/ramp-neurips-2026","wl":0},{"d":8,"s":"18:00","e":"21:30","t":"Frontier Field Notes: NeurIPS After Hours","h":"Main Sequence","v":"Cicada Innovations","a":"approval","st":"spots","l":15,"g":0,"u":"https://luma.com/ywkg4bzs","wl":0},{"d":8,"s":"18:00","e":"21:30","t":"MATS AI Safety Social Mixer at NeurIPS in Sydney","h":"MATS Research","v":"Sydney","a":"approval","st":"spots","l":246,"g":0,"u":"https://luma.com/ec6yl4hk","wl":0},{"d":8,"s":"18:00","e":"21:00","t":"NeurIPS After Hours with Handshake AI","h":"Handshake AI","v":"Pyrmont · on approval","a":"approval","st":"spots","l":47,"g":0,"u":"https://luma.com/qpy05a8l","wl":0},{"d":8,"s":"18:00","e":"22:00","t":"Open Waters: Wavelabs Developer Night on Sydney Harbour","h":"TensorWave × AMD","v":"Sydney","a":"approval","st":"spots","l":107,"g":13,"u":"https://luma.com/f79d0x2k","wl":0},{"d":8,"s":"18:00","e":"20:30","t":"Orbit Sydney: Introducing Perplexity’s Frontier Research Lab","h":"Perplexity","v":"Address on approval","a":"approval","st":"spots","l":102,"g":0,"u":"https://luma.com/n6djr7s4","wl":0},{"d":8,"s":"18:00","e":"21:00","t":"Ricursive x Lightspeed Happy Hour","h":"Ricursive and Lightspeed Venture Partners","v":"Sora Rooftop Bar","a":"approval","st":"spots","l":57,"g":23,"u":"https://luma.com/2gpwhmuy","wl":0},{"d":8,"s":"18:00","e":"21:00","t":"Turing @ NeurIPS: After Hours","h":"Turing","v":"Darling Harbour · on approval","a":"approval","st":"spots","l":116,"g":0,"u":"https://luma.com/turing.sydney.2026","wl":0},{"d":8,"s":"18:00","e":"00:00","t":"Weights & Whiskies: A NeurIPS Night with Gimlet Labs and NVIDIA","h":"Gimlet Labs and NVIDIA","v":"Address on approval","a":"approval","st":"full","l":0,"g":0,"u":"https://luma.com/25lrt7o6","wl":1},{"d":8,"s":"18:30","e":"21:30","t":"Camp Code-Gen Dinner at NeurIPS 2026 Sydney","h":"Revelo","v":"Aria, Circular Quay","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/revelo-neurips-2026-sydney-dinner","wl":0},{"d":8,"s":"18:30","e":"22:30","t":"Latent Space: NeurIPS 2026 Drinks on the Harbour","h":"UNSW AI Institute","v":"Pyrmont · on approval","a":"approval","st":"spots","l":163,"g":837,"u":"https://luma.com/l9q2l215","wl":0},{"d":8,"s":"18:30","e":"21:30","t":"Odyssey After Hours: NeurIPS 2026","h":"Odyssey","v":"Address on approval","a":"approval","st":"spots","l":29,"g":0,"u":"https://luma.com/odyssey-ifi6","wl":0},{"d":8,"s":"18:30","e":"21:00","t":"Quadrillion Networking Night @ NeurIPS","h":"Quadrillion","v":"Address on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/b0h0fvh1","wl":0},{"d":8,"s":"18:30","e":"21:30","t":"Salesforce AI Research Reception","h":"Salesforce AI Research","v":"Sydney","a":"invite","st":"closed","l":null,"g":null,"u":"https://qrsntu.org/service/neurips26/socials/?city=sydney","wl":0},{"d":8,"s":"18:30","e":"21:30","t":"Training at Sunset NeurIPS 2026","h":"Baseten, Base Labs and Conviction","v":"Coogee Pavilion Rooftop","a":"approval","st":"spots","l":1656,"g":0,"u":"https://luma.com/baseten26","wl":0},{"d":8,"s":"18:45","e":"20:00","t":"Silicon After Dark @ NeurIPS 2026, hosted by Voltai","h":"Voltai","v":"King Street Wharf 9, Lime St, Sydney 2000","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/z4q4dpnm","wl":0},{"d":8,"s":"19:00","e":"21:00","t":"AI Infra Builders Social at NeurIPS 2026 — Hosted by SGLang and Oracle Cloud Infrastructure (OCI)","h":"SGLang and Oracle Cloud Infrastructure","v":"Address on approval","a":"approval","st":"full","l":0,"g":525,"u":"https://luma.com/sglang-ikbr","wl":1},{"d":8,"s":"19:00","e":"21:00","t":"Building Multilingual and Multiregional Safety Datasets: A Roundtable on Data Collection Methodology","h":"NeurIPS","v":"C3.2","a":"official","st":"open","l":null,"g":null,"u":"https://neurips.cc/virtual/2026/loc/sydney/social/180827","wl":0},{"d":8,"s":"19:00","e":"22:00","t":"Evening Social for Experienced Researchers","h":"Citadel Securities","v":"Sydney","a":"invite","st":"closed","l":null,"g":null,"u":"https://citadel.yello.co/app/collect/event/TF2-c68vM-rYJGKp7FanUQ","wl":0},{"d":8,"s":"19:00","e":"21:00","t":"Generative AI and the Creator Economy","h":"NeurIPS","v":"C3.6","a":"official","st":"open","l":null,"g":null,"u":"https://neurips.cc/virtual/2026/loc/sydney/social/180829","wl":0},{"d":8,"s":"19:00","e":"21:00","t":"Lost in Translation, Found in Interdisciplinarity","h":"NeurIPS","v":"C2.2 - C2.3","a":"official","st":"open","l":null,"g":null,"u":"https://neurips.cc/virtual/2026/loc/sydney/social/180826","wl":0},{"d":8,"s":"19:00","e":"21:00","t":"Muslims in ML Social","h":"NeurIPS","v":"Grand Ballroom B2 - B3","a":"official","st":"open","l":null,"g":null,"u":"https://neurips.cc/virtual/2026/loc/sydney/social/180830","wl":0},{"d":8,"s":"19:00","e":"21:00","t":"NeurIPS 2026 Abridge Happy Hour","h":"Abridge","v":"Barangaroo · on approval","a":"approval","st":"spots","l":800,"g":0,"u":"https://luma.com/gccysou3","wl":0},{"d":8,"s":"20:00","e":"00:00","t":"Cartesia x NeurIPS: After Hours","h":"Cartesia","v":"Darling Harbour · on approval","a":"approval","st":"spots","l":230,"g":20,"u":"https://luma.com/cartesia-jic4","wl":0},{"d":8,"s":"21:00","e":"23:00","t":"Prolific NeurIPS: Drinks + Dinner Social Event","h":"Prolific","v":"The Rocks · on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/wrwrnqpw","wl":0},{"d":9,"s":"07:20","e":"09:00","t":"Prior Labs Run Club at NeurIPS Sydney","h":"Prior Labs","v":"Darling Harbour Carousel, Pyrmont NSW 2009","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/bhtw05ih","wl":0},{"d":9,"s":"09:00","e":"11:30","t":"Models & Molecules / NeurIPS Sydney Edition","h":"Valen Labs","v":"Organizer description and calendar disagree on the day. Confirm before booking.","a":"approval","st":"open","l":null,"g":19,"u":"https://luma.com/yacvi7ef","wl":0},{"d":9,"s":"09:00","e":"17:00","t":"Queer in AI × {Dis}Ability in AI Workshop","h":"Queer in AI and {Dis}Ability in AI","v":"ICC Sydney","a":"official","st":"open","l":null,"g":null,"u":"https://www.queerinai.com/neurips-2026","wl":0},{"d":9,"s":"09:30","e":"14:00","t":"i14 Sydney Workshop","h":"i14","v":"Sydney","a":"approval","st":"full","l":0,"g":0,"u":"https://luma.com/524uf8u0","wl":1},{"d":9,"s":"11:30","e":"12:30","t":"Kinetic x NeurIPS: Healthcare Evals Lunch","h":"Kinetic Systems","v":"Darling Harbour","a":"approval","st":"full","l":0,"g":0,"u":"https://luma.com/dl9burbs","wl":1},{"d":9,"s":"11:45","e":"15:00","t":"Alterra Labs: NeurIPS Lunch","h":"Alterra Labs","v":"Address on approval","a":"approval","st":"spots","l":95,"g":15,"u":"https://luma.com/fx8xql0n","wl":0},{"d":9,"s":"12:00","e":"14:00","t":"Amplify Bio NeurIPS Event - Sydney","h":"Amplify Bio","v":"Address on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/amplify-fhsn","wl":0},{"d":9,"s":"12:00","e":"14:00","t":"Benchmark NeurIPS Researchers Lunch","h":"Benchmark","v":"Address on approval","a":"approval","st":"spots","l":12,"g":0,"u":"https://luma.com/ccv8zply","wl":0},{"d":9,"s":"12:00","e":"14:00","t":"Camp Code-Gen Lunch Workshop at NeurIPS 2026 Sydney","h":"Revelo","v":"Address on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/revelo-neurips-2026-sydney-lunch-workshop","wl":0},{"d":9,"s":"12:00","e":"14:00","t":"Longitude Labs NeurIPS Caviar Lunch","h":"Longitude Labs","v":"Darling Harbour · on approval","a":"approval","st":"spots","l":20,"g":180,"u":"https://luma.com/2kj5qtvu","wl":0},{"d":9,"s":"14:00","e":"16:30","t":"AI Safety Afternoon Café: Collabs & Co-Founders","h":"Sydney AI Safety Space","v":"Sydney AI Safety Space (SASS)","a":"invite","st":"spots","l":16,"g":9,"u":"https://luma.com/lj8rl449","wl":0},{"d":9,"s":"16:30","e":"21:00","t":"NVIDIA Nemotron Summit","h":"NVIDIA","v":"W Sydney, 31 Wheat Rd, Sydney NSW 2000, Aust","a":"approval","st":"spots","l":74,"g":276,"u":"https://luma.com/neurips-nemotron-summit","wl":0},{"d":9,"s":"17:00","e":"20:00","t":"Women Who Codex Sydney | NeurIPS Edition","h":"OpenAI and UTS","v":"Ultimo · on approval","a":"approval","st":"spots","l":88,"g":0,"u":"https://luma.com/neurips-women-who-codex","wl":0},{"d":9,"s":"17:30","e":"","t":"Healthcare AI Happy Hour","h":"Hippocratic AI","v":"Near ICC Sydney","a":"invite","st":"closed","l":null,"g":null,"u":"https://partiful.com/e/vpOwuLGrUQdnXuoWMkxp","wl":0},{"d":9,"s":"17:30","e":"22:00","t":"OPPO Skyrim Capital 学术微醺 SideParty","h":"OPPO Skyrim Capital","v":"Sydney","a":"approval","st":"full","l":0,"g":74,"u":"https://luma.com/6e4ocd3x","wl":1},{"d":9,"s":"17:30","e":"20:00","t":"SambaHouse AI Night Sydney (presented with SCX.ai & Intel)","h":"SambaNova, SCX.ai and Intel","v":"Watermans Room at 12-Micron, Barangaroo","a":"approval","st":"full","l":0,"g":431,"u":"https://luma.com/371430bq","wl":1},{"d":9,"s":"18:00","e":"21:30","t":"AMD After Party @ NeurIPS 2026 (Sydney)","h":"AMD, Inferact and Embedded LLM","v":"Address on approval","a":"approval","st":"full","l":0,"g":506,"u":"https://luma.com/amd-pm6q","wl":0},{"d":9,"s":"18:00","e":"22:00","t":"Diffusion After Dark: a generative models happy hour @ NeurIPS","h":"Rapidata","v":"Pyrmont Bridge Hotel","a":"approval","st":"spots","l":40,"g":50,"u":"https://luma.com/mjomxeyq","wl":0},{"d":9,"s":"18:00","e":"22:00","t":"Flow Traders: Game on (NeurIPS 2026)","h":"Flow Traders","v":"Chippendale","a":"approval","st":"spots","l":111,"g":59,"u":"https://luma.com/xpp2vco2","wl":0},{"d":9,"s":"18:00","e":"21:00","t":"Google DeepMind and Kaggle at NeurIPS 2026: Benchmarks and Builders Happy Hour","h":"Google DeepMind, Kaggle and Cerebral Valley","v":"Sydney","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/google-neurips-happy-hour","wl":0},{"d":9,"s":"18:00","e":"21:00","t":"Mercor NeurIPS Sydney Cocktail Party","h":"Mercor","v":"Vogue Café, Cockle Bay Wharf, Darling Harbour","a":"approval","st":"spots","l":200,"g":0,"u":"https://luma.com/o0cek0ry","wl":0},{"d":9,"s":"18:00","e":"21:00","t":"NeurIPS After Hours: Sydney Harbour Cruise with Handshake AI","h":"Handshake AI","v":"Sydney Harbour","a":"approval","st":"spots","l":21,"g":0,"u":"https://luma.com/anh8h92p","wl":0},{"d":9,"s":"18:00","e":"21:00","t":"NeurIPS Skyline Happy Hour","h":"Snorkel AI","v":"Sky Tower at The Oriana, Circular Quay","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/htty65jp","wl":0},{"d":9,"s":"18:00","e":"21:00","t":"NeurIPS x Appen: Happy Hour on the Harbour","h":"Appen","v":"Darling Harbour · on approval","a":"approval","st":"spots","l":307,"g":443,"u":"https://luma.com/8wu2z11b","wl":0},{"d":9,"s":"18:00","e":"22:00","t":"Off the Record","h":"Airtree Ventures","v":"Rekodo Vinyl Bar, Barangaroo House","a":"approval","st":"full","l":0,"g":0,"u":"https://luma.com/a9fnug18","wl":0},{"d":9,"s":"18:00","e":"22:00","t":"Physical AI Dinner with Mecka @NeurIPS","h":"Mecka","v":"Sydney","a":"approval","st":"spots","l":24,"g":0,"u":"https://luma.com/dpyr4ph4","wl":0},{"d":9,"s":"18:00","e":"21:30","t":"Sydney NeurIPS Yum Cha Night","h":"Ray Zhu","v":"Chinatown · on approval","a":"approval","st":"spots","l":99,"g":1,"u":"https://luma.com/qb0jhx2e","wl":0},{"d":9,"s":"18:00","e":"22:00","t":"Together Table: NeurIPS Sydney edition","h":"Together AI","v":"AORI RESTAURANT, 39 Lime St, Sydney 2000","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/TogetherTable-NeurIPS","wl":0},{"d":9,"s":"18:15","e":"21:15","t":"Wednesday 9th December - Exclusive Yacht Party on Sydney Harbour with G-Research","h":"G-Research","v":"Darling Harbour · on approval","a":"approval","st":"spots","l":247,"g":0,"u":"https://luma.com/gresearch0912","wl":0},{"d":9,"s":"18:30","e":"20:30","t":"Accomplish AI x Lightspeed Dinner","h":"Accomplish AI and Lightspeed Venture Partners","v":"Woodcut","a":"approval","st":"full","l":0,"g":20,"u":"https://luma.com/7tmvlxbx","wl":1},{"d":9,"s":"18:30","e":"21:00","t":"Camp Code-Gen Harbour Cruise at NeurIPS 2026 Sydney","h":"Revelo","v":"Address on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/revelo-neurips-2026-sydney-harbour-cruise","wl":0},{"d":9,"s":"18:30","e":"22:00","t":"Evening Social with Citadel and Citadel Securities","h":"Citadel and Citadel Securities","v":"Sydney","a":"invite","st":"closed","l":null,"g":null,"u":"https://citadel.yello.co/app/collect/event/WwAYs7FqZKSxzwFu8XnJSg","wl":0},{"d":9,"s":"18:30","e":"22:00","t":"Mixer of Experts | Reflection Happy Hour @ NeurIPS 2026","h":"Reflection","v":"Melba's Rooftop, Circular Quay","a":"approval","st":"spots","l":411,"g":0,"u":"https://luma.com/li3zdnka","wl":0},{"d":9,"s":"18:30","e":"22:00","t":"Shiok in Sydney: Great Models, Better Networks","h":"Singapore Global Network","v":"Darling Harbour · on approval","a":"approval","st":"spots","l":200,"g":0,"u":"https://luma.com/1nfdw3l8","wl":0},{"d":9,"s":"18:45","e":"22:00","t":"NeurIPS Yacht Party by Abaka AI x Veeda AI","h":"Abaka AI","v":"Sydney Harbour","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/yacht-party","wl":0},{"d":9,"s":"19:00","e":"21:00","t":"Finding Your Path in AI Safety & Security Research","h":"NeurIPS","v":"C3.2","a":"official","st":"open","l":null,"g":null,"u":"https://neurips.cc/virtual/2026/loc/sydney/social/180832","wl":0},{"d":9,"s":"19:00","e":"21:00","t":"In Silico, In Vitro, In Vivo: The Protein Design Social","h":"NeurIPS","v":"C3.6","a":"official","st":"open","l":null,"g":null,"u":"https://neurips.cc/virtual/2026/loc/sydney/social/180834","wl":0},{"d":9,"s":"19:00","e":"22:00","t":"Liquid Social Event","h":"Liquid AI","v":"Sydney","a":"approval","st":"spots","l":123,"g":0,"u":"https://luma.com/l18szbk7","wl":0},{"d":9,"s":"19:00","e":"21:00","t":"Multimodal AI Studio: Create Your Virtual Idol","h":"NeurIPS","v":"Parkside 2","a":"official","st":"open","l":null,"g":null,"u":"https://neurips.cc/virtual/2026/loc/sydney/social/180833","wl":0},{"d":9,"s":"19:00","e":"21:00","t":"The Human Context of AI: Whose Perspective Counts? | NeurIPS 2026 Social Event","h":"CLRLC","v":"Sydney","a":"open","st":"full","l":0,"g":150,"u":"https://luma.com/6err85tw","wl":0},{"d":9,"s":"19:00","e":"22:30","t":"Under the Southern Sky: A Founders' Night at NeurIPS","h":"GMI Cloud","v":"Chinese Garden of Friendship","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/gmicloud-fwdz","wl":0},{"d":9,"s":"19:30","e":"22:30","t":"SGLang × Ricursive Meetup at NeurIPS 2026","h":"SGLang and Ricursive Intelligence","v":"Sydney","a":"approval","st":"spots","l":83,"g":117,"u":"https://luma.com/sglang-v7q4","wl":0},{"d":9,"s":"20:00","e":"23:00","t":"Corma After Hours @ NeurIPS","h":"Corma","v":"Sydney","a":"approval","st":"open","l":null,"g":33,"u":"https://luma.com/9lektwam","wl":0},{"d":9,"s":"20:30","e":"02:00","t":"Raphelion Bio at NeurIPS 2026 Sydney","h":"Raphelion Bio","v":"Sydney","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/96r9wmby","wl":0},{"d":9,"s":"","e":"","t":"Frontier AI Social Chat & Happy Hour","h":"Ubiquant (九坤投资) × IQuest","v":"Choose 14:00 or 20:00 AEDT on the form. Final session confirmed by email.","a":"invite","st":"closed","l":null,"g":null,"u":"https://www.wjx.cn/vm/tRsGh3S.aspx","wl":0},{"d":10,"s":"08:00","e":"08:45","t":"i14 AI Efficiency Breakfast","h":"i14","v":"Sydney","a":"approval","st":"spots","l":40,"g":0,"u":"https://luma.com/pzhgwark","wl":0},{"d":10,"s":"08:30","e":"10:30","t":"NeurIPS 2026 Sydney Affinity Group Breakfast","h":"Google and Google DeepMind","v":"Planar Restaurant, Darling Harbour","a":"invite","st":"closed","l":null,"g":null,"u":"https://rsvp.withgoogle.com/events/sydaffinitygroup","wl":0},{"d":10,"s":"11:00","e":"15:00","t":"NeurIPS 2026: Networking Lunch","h":"Citadel and Citadel Securities","v":"Address on approval","a":"invite","st":"closed","l":null,"g":null,"u":"https://citadel.yello.co/app/collect/event/_z5w6pFV_-CvHd_KjTJTbA","wl":0},{"d":10,"s":"14:30","e":"17:00","t":"Sustainable Intelligence","h":"University of Sydney","v":"University of Sydney, Camperdown campus","a":"form","st":"open","l":null,"g":null,"u":"https://www.eventbrite.com.au/e/sustainable-intelligence-university-of-sydney-neurips-2026-side-event-tickets-2005061962304","wl":0},{"d":10,"s":"17:30","e":"20:00","t":"AI building AI: Yoshua Bengio in conversation","h":"Gradient Institute","v":"Camperdown","a":"approval","st":"full","l":0,"g":0,"u":"https://luma.com/khv8phvu","wl":1},{"d":10,"s":"18:00","e":"21:00","t":"Alice Labs @NeurIPS - AI Safety, Security and Whiskey","h":"Alice Labs","v":"Prefecture 48, 230 Sussex St, Sydney 2000","a":"approval","st":"spots","l":16,"g":24,"u":"https://luma.com/ro49w4xw","wl":0},{"d":10,"s":"18:00","e":"22:00","t":"FBR ROM NeurIPS AFTERS","h":"FBR ROM","v":"Dawes Point · on approval","a":"approval","st":"spots","l":1,"g":159,"u":"https://luma.com/q73vd89e","wl":0},{"d":10,"s":"18:00","e":"21:00","t":"Google x Reactor NeurIPS Cocktail Hour","h":"Google and Reactor","v":"W Sydney, 31 Wheat Rd, Sydney 2000","a":"approval","st":"open","l":null,"g":214,"u":"https://luma.com/rgwx0dnh","wl":0},{"d":10,"s":"18:00","e":"21:30","t":"Happy Hour: AWS Trainium Frontier results on a fixed compute budget, by the teams who built them","h":"AWS","v":"Sydney","a":"open","st":"full","l":0,"g":0,"u":"https://luma.com/b0hw5q8y","wl":0},{"d":10,"s":"18:00","e":"21:00","t":"Mercor NeurIPS Sydney Private Dinner at Atelier","h":"Mercor","v":"Atelier by Sofitel, Sofitel Sydney Darling Harbour","a":"approval","st":"spots","l":14,"g":0,"u":"https://luma.com/t3r7wuev","wl":0},{"d":10,"s":"18:00","e":"22:00","t":"NVIDIA Researcher Celebration","h":"NVIDIA","v":"Hay Street Market","a":"approval","st":"spots","l":53,"g":447,"u":"https://luma.com/neurips-research-celebration","wl":0},{"d":10,"s":"18:00","e":"23:00","t":"Prior Beach Meet Up at NeurIPS Sydney","h":"Prior Labs","v":"Bondi Beach · on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/ia29v7xe","wl":0},{"d":10,"s":"18:00","e":"21:00","t":"School of Data Science Reception and Dinner · 学院招待会","h":"CUHK-Shenzhen","v":"Fraser Suites Sydney","a":"invite","st":"closed","l":null,"g":null,"u":"https://www.xiaohongshu.com/explore/6aec395a00000000160054f3","wl":0},{"d":10,"s":"18:00","e":"22:00","t":"Tencent Qingyun Night · 腾讯青云之夜","h":"Tencent Qingyun","v":"Sydney","a":"invite","st":"closed","l":null,"g":null,"u":"https://www.xiaohongshu.com/explore/6afd4490000000001f0156b5","wl":0},{"d":10,"s":"18:00","e":"21:00","t":"Vercel x Artificial Analysis NeurIPS SYD","h":"Artificial Analysis and Vercel","v":"Address on approval","a":"approval","st":"spots","l":96,"g":0,"u":"https://luma.com/vercel-xzmw","wl":0},{"d":10,"s":"18:00","e":"22:00","t":"[Sydney] Build AI x NeurIPS: Physical AI & Koalas After Dark","h":"Build AI","v":"WILD LIFE Sydney Zoo, 1-5 Wheat Rd, Sydney 2000","a":"approval","st":"open","l":null,"g":220,"u":"https://luma.com/hxduf68y","wl":0},{"d":10,"s":"18:30","e":"21:30","t":"AI Safety Networking Night - Sydney Conference Week","h":"Sydney AI Safety Space","v":"Sydney","a":"approval","st":"full","l":0,"g":126,"u":"https://luma.com/qw32xqfa","wl":0},{"d":10,"s":"18:30","e":"23:00","t":"The Machine Soirée","h":"Mecka, Nous Research and Robot Ventures","v":"Sydney","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/aikqtx79","wl":0},{"d":10,"s":"19:00","e":"22:00","t":"Agents Off Duty: a harbourside happy hour","h":"SGLang Meetups","v":"Sydney","a":"approval","st":"spots","l":100,"g":0,"u":"https://luma.com/qdndk04v","wl":0},{"d":10,"s":"19:00","e":"22:00","t":"Late Fusion: a GSA Dinner","h":"GSA Capital","v":"One Dining Teahouse Bar & Restaurants","a":"approval","st":"full","l":0,"g":0,"u":"https://luma.com/qekw5st2","wl":1},{"d":10,"s":"19:00","e":"23:00","t":"Prolific NeurIPS: Waterfront Night Party","h":"Prolific and AI Circle","v":"Address on approval","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/1dyw5lkx","wl":0},{"d":10,"s":"19:00","e":"23:00","t":"[NeurIPS] Local Forecast: Where Is On-Device AI Headed? — ODI × MacPaw Rooftop Social","h":"MacPaw and the ODI workshop","v":"Pyrmont Bridge Hotel, 96 Union St, Pyrmont NSW 2009","a":"approval","st":"open","l":null,"g":61,"u":"https://luma.com/e4cbr6vb","wl":0},{"d":10,"s":"19:30","e":"22:30","t":"Outcome or Route? Philo Labs + Aptura Happy Hour at NeurIPS Sydney","h":"Philo Labs and Aptura","v":"Sydney","a":"approval","st":"spots","l":234,"g":16,"u":"https://luma.com/zgi5yga5","wl":0},{"d":10,"s":"23:00","e":"04:00","t":"Mercor NeurIPS Sydney After Party at Club Ivy","h":"Mercor","v":"ivy Sydney","a":"approval","st":"spots","l":40,"g":0,"u":"https://luma.com/bqlc8rtg","wl":0},{"d":11,"s":"06:00","e":"08:00","t":"Friday 11th December - Morning Run at Bondi Beach, hosted by G-Research","h":"G-Research","v":"Harry's Bondi Cafe, Bondi Beach","a":"approval","st":"spots","l":86,"g":0,"u":"https://luma.com/gresearch1112","wl":0},{"d":11,"s":"13:30","e":"14:30","t":"Learn to Surf at NeurIPS with Poindexter Labs","h":"Poindexter Labs","v":"Ramsgate Avenue, Ramsgate Ave, North Bondi NSW 2026","a":"approval","st":"spots","l":15,"g":0,"u":"https://luma.com/75pq8mp3","wl":0},{"d":11,"s":"17:30","e":"19:30","t":"Workshop Reception","h":"NeurIPS","v":"ICC Sydney","a":"official","st":"open","l":null,"g":null,"u":"https://neurips.cc/virtual/2026/loc/sydney/180684","wl":0},{"d":11,"s":"18:00","e":"21:00","t":"NeurIPS 2026 SIMBIOCHEM Social Event × NVIDIA, Novo Nordisk, Viva Biotech & Bioyond","h":"SIMBIOCHEM workshop with NVIDIA, Novo Nordisk, Viva Biotech and Bioyond","v":"Address on approval","a":"approval","st":"spots","l":43,"g":57,"u":"https://luma.com/lxx8jyzl","wl":0},{"d":11,"s":"18:30","e":"21:00","t":"Full-Duplex Voice Al Meetup @ NeurIPS 2026","h":"Magic Data and MagicHub","v":"Address on approval","a":"approval","st":"spots","l":3,"g":97,"u":"https://luma.com/ey5bxuwx","wl":0},{"d":11,"s":"19:00","e":"21:30","t":"Alignment After Hours: AI Safety Meetup #2 - Sydney Conference Week","h":"Sydney AI Safety Space","v":"Sydney AI Safety Space, Chippendale","a":"invite","st":"full","l":0,"g":68,"u":"https://luma.com/4443lvnw","wl":1},{"d":11,"s":"19:00","e":"22:00","t":"BeNTo Workshop @ NeurIPS 2026 (Sydney)","h":"BeNTo workshop with Cerebras and Output Labs","v":"Haymarket","a":"approval","st":"spots","l":47,"g":0,"u":"https://luma.com/8xy4o2fl","wl":0},{"d":11,"s":"19:30","e":"23:00","t":"The Agent Gala, Sydney","h":"Nebius, OpenAI and Lyra Capital","v":"Sydney","a":"approval","st":"spots","l":110,"g":190,"u":"https://luma.com/9qo68tr0","wl":0},{"d":12,"s":"09:00","e":"17:00","t":"AI Safety Daytrip with Alice Labs - Explore Greater Sydney","h":"Alice Labs","v":"Sydney","a":"approval","st":"spots","l":24,"g":1,"u":"https://luma.com/ytrmzxri","wl":0},{"d":12,"s":"17:30","e":"19:30","t":"IAB @ NeurIPS 2026 — After Workshop Dinner","h":"Interpreting Agent Behavior (IAB) workshop","v":"TBD — Sydney","a":"approval","st":"open","l":null,"g":10,"u":"https://luma.com/hitcwrw4","wl":0},{"d":12,"s":"18:00","e":"23:00","t":"ML for Systems Happy Hour @ NeurIPS ‘26","h":"ML for Systems workshop with Modal","v":"Venue to be announced","a":"approval","st":"open","l":null,"g":0,"u":"https://luma.com/btydutcu","wl":0},{"d":12,"s":"20:00","e":"21:00","t":"Kinetic x NeurIPS: Research Dinner","h":"Kinetic Systems","v":"Sydney","a":"approval","st":"spots","l":19,"g":0,"u":"https://luma.com/d8vfrr5e","wl":0},{"d":12,"s":"","e":"","t":"ODI After-workshop Dinner","h":"On-Device Intelligence workshop","v":"Sydney","a":"invite","st":"closed","l":null,"g":null,"u":"https://www.xiaohongshu.com/explore/6b078db8000000001802927a","wl":0}]</script>
+<script>
+(function(){
+  var rows = JSON.parse(document.getElementById('data').textContent);
+  var WD = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var MONTH = 'December';
+  var DOW = {4:'Friday',5:'Saturday',6:'Sunday',7:'Monday',8:'Tuesday',9:'Wednesday',10:'Thursday',11:'Friday',12:'Saturday'};
+
+  var ACCESS = [
+    ['open','Open'],['approval','Approval'],['invite','Invite'],['form','Form'],['official','Badge']
+  ];
+
+  var state = {day:'all', access:'all', status:'any', q:''};
+
+  function esc(s){return String(s).replace(/[&<>"]/g, function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+  function accessLabel(a){
+    for (var i=0;i<ACCESS.length;i++) if (ACCESS[i][0]===a) return ACCESS[i][1];
+    return a;
+  }
+
+  function statusText(r){
+    if (r.st==='full' && r.wl) return '<span class="dot waitlist"></span><span class="st-waitlist">Full · waitlist</span>';
+    if (r.st==='full') return '<span class="dot full"></span><span class="st-full">Full</span>';
+    if (r.st==='spots') return '<span class="dot spots"></span>' + r.l + ' left';
+    return '';
+  }
+
+  function match(r){
+    if (state.day!=='all' && r.d!==+state.day) return false;
+    if (state.access!=='all' && r.a!==state.access) return false;
+    if (state.status==='waitlist' && !(r.st==='full' && r.wl)) return false;
+    if (state.status==='full' && r.st!=='full') return false;
+    if (state.status==='open' && !(r.st==='open'||r.st==='spots')) return false;
+    if (state.q){
+      var hay = (r.t+' '+r.h+' '+r.v+' '+r.u).toLowerCase();
+      var parts = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+      for (var i=0;i<parts.length;i++) if (hay.indexOf(parts[i])<0) return false;
+    }
+    return true;
+  }
+
+  function render(){
+    var shown = rows.filter(match);
+    var body = document.getElementById('body');
+    var html = '', cur = null, dayCount = {};
+    shown.forEach(function(r){ dayCount[r.d] = (dayCount[r.d]||0)+1; });
+    shown.forEach(function(r){
+      if (r.d !== cur){
+        cur = r.d;
+        html += '<tr class="dayrow"><td colspan="5"><b>' + DOW[r.d] + ' ' + r.d + ' ' + MONTH +
+                '</b><span>' + dayCount[r.d] + (dayCount[r.d]===1?' event':' events') + '</span></td></tr>';
+      }
+      html += '<tr class="ev">' +
+        '<td class="time"><b>' + (r.s || 'TBD') + '</b></td>' +
+        '<td class="ev-cell"><a href="' + esc(r.u) + '" target="_blank" rel="noopener">' +
+          '<div class="title">' + esc(r.t) + '<span class="arrow">↗</span></div>' +
+          '<div class="host">' + esc(r.h) + '</div></a></td>' +
+        '<td class="venue">' + esc(r.v) + '</td>' +
+        '<td class="access"><span class="pill ' + r.a + '">' + accessLabel(r.a) + '</span></td>' +
+        '<td class="status">' + statusText(r) + '</td>' +
+      '</tr>';
+    });
+    if (!shown.length) html = '<tr><td class="empty" colspan="5">No events match these filters.</td></tr>';
+    document.getElementById('body').innerHTML = html;
+    document.getElementById('count').innerHTML = '<b>' + shown.length + '</b> of ' + rows.length + ' events';
+  }
+
+  function chip(label, value, pressed, count){
+    return '<button class="chip" data-v="' + value + '" aria-pressed="' + pressed + '">' + label +
+           (count!=null ? '<i>' + count + '</i>' : '') + '</button>';
+  }
+
+  function buildChips(){
+    var days = {};
+    rows.forEach(function(r){ days[r.d] = (days[r.d]||0)+1; });
+    var dh = chip('All','all',state.day==='all', rows.length);
+    Object.keys(days).sort(function(a,b){return a-b;}).forEach(function(d){
+      dh += chip(WD[new Date(2026,11,+d).getDay()] + ' ' + d, d, state.day===d, days[d]);
+    });
+    document.getElementById('g-day').innerHTML = '<span class="glabel">Day</span>' + dh;
+
+    var acc = {open:0,approval:0,invite:0,form:0,official:0};
+    rows.forEach(function(r){ acc[r.a] = (acc[r.a]||0)+1; });
+    var ah = chip('All','all',state.access==='all', rows.length);
+    ACCESS.forEach(function(a){ if (acc[a[0]]) ah += chip(a[1], a[0], state.access===a[0], acc[a[0]]); });
+    document.getElementById('g-access').innerHTML = '<span class="glabel">Access</span>' + ah;
+
+    var sh = chip('Any','any',state.status==='any');
+    sh += chip('Available','open',state.status==='open');
+    sh += chip('Waitlist','waitlist',state.status==='waitlist');
+    sh += chip('Full','full',state.status==='full');
+    document.getElementById('g-status').innerHTML = '<span class="glabel">Availability</span>' + sh;
+  }
+
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.chip');
+    if (b){
+      var group = b.parentNode.id;
+      var v = b.dataset.v;
+      if (group==='g-day') state.day = v;
+      if (group==='g-access') state.access = v;
+      if (group==='g-status') state.status = v;
+      buildChips(); render();
+    }
+  });
+
+  var q = document.getElementById('q');
+  q.addEventListener('input', function(){ state.q = q.value.trim(); render(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key==='/' && document.activeElement!==q){ e.preventDefault(); q.focus(); }
+    if (e.key==='Escape' && document.activeElement===q){ q.value=''; state.q=''; q.blur(); render(); }
+  });
+
+  // theme
+  var root = document.documentElement;
+  function applyTheme(mode){
+    var dark = mode==='dark' || (mode==='auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    document.querySelectorAll('[data-theme-set]').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.dataset.themeSet===mode));
+    });
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('ns26-theme'); } catch(e){}
+  var mode = saved || 'auto';
+  applyTheme(mode);
+  document.querySelectorAll('[data-theme-set]').forEach(function(b){
+    b.addEventListener('click', function(){
+      mode = b.dataset.themeSet;
+      try { localStorage.setItem('ns26-theme', mode); } catch(e){}
+      applyTheme(mode);
+    });
+  });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(){ if (mode==='auto') applyTheme('auto'); });
+
+  buildChips();
+  render();
+
+  function setCtrlHeight(){
+    var c = document.querySelector('.controls');
+    document.documentElement.style.setProperty('--ctrl-h', c.offsetHeight + 'px');
+  }
+  setCtrlHeight();
+  window.addEventListener('resize', setCtrlHeight);
+})();
+</script>
+</body>
+</html>
