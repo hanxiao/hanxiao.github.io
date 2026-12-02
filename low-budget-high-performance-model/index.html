@@ -4,23 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>min cost ( max perf (model) ) · Han Xiao</title>
-<meta name="description" content="Measured GCP GPU Pareto frontier and one-click provisioning across LLM, Image, Video, and Audio/TTS open-weight models.">
+<meta name="description" content="Teaching agents to run frontier open-weight models on low-budget GPUs for faster and cheaper RSI experiment cycles across LLM, Image, Video, and Audio/TTS.">
 <meta name="author" content="Han Xiao">
 <link rel="canonical" href="https://hanxiao.io/low-budget-high-performance-model/">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="5" fill="%23111214"/><text x="16" y="21" font-family="Georgia,serif" font-size="15" font-style="italic" fill="%23f8f7f4" text-anchor="middle">m</text><circle cx="25" cy="9" r="3" fill="%23c83e2b"/></svg>'>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Han Xiao">
 <meta property="og:url" content="https://hanxiao.io/low-budget-high-performance-model/">
-<meta property="og:title" content="min cost ( max perf (model) )">
-<meta property="og:description" content="Measured GCP GPU Pareto frontier and one-click provisioning across LLM, Image, Video, and Audio/TTS open models.">
+<meta property="og:title" content="min cost ( max perf (model) ) · for faster &amp; cheaper RSI experiment cycle">
+<meta property="og:description" content="Teaching agents to run frontier open-weight models on low-budget GPUs for faster and cheaper RSI experiment cycles across LLM, Image, Video, and Audio/TTS.">
 <meta property="og:image" content="https://hanxiao.io/low-budget-high-performance-model/og.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@hxiao">
+<meta name="twitter:title" content="min cost ( max perf (model) ) · for faster &amp; cheaper RSI experiment cycle">
+<meta name="twitter:description" content="Teaching agents to run frontier open-weight models on low-budget GPUs for faster and cheaper RSI experiment cycles.">
 <meta name="twitter:image" content="https://hanxiao.io/low-budget-high-performance-model/og.png">
 <script>
-(function(){try{var m=localStorage.getItem('lbhp-theme')||'auto';var d=m==='dark'||(m==='auto'&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();
+(function(){try{var m=localStorage.getItem('lbhp-theme')||'auto';var d=m==='dark'||(m==='auto'&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');if(localStorage.getItem('lbhp-why-dismissed')==='1'){document.documentElement.setAttribute('data-why-hidden','1');}}catch(e){}})();
 </script>
 <style>
 :root{
@@ -92,11 +94,27 @@ header{padding:18px 0 12px;display:flex;align-items:center;justify-content:space
 .cat-cnt{font-size:10px;color:var(--faint);font-variant-numeric:tabular-nums}
 .cat-btn[aria-selected="true"] .cat-cnt{color:var(--soft)}
 
-/* ---------- concise RSI / agent thesis strip (under logo, above tabs) ---------- */
+/* ---------- dismissible Why this project? box (under logo, above tabs) ---------- */
+:root[data-why-hidden="1"] .thesis{display:none}
 .thesis{
-  margin-top:2px;padding:8px 11px;border-left:2px solid var(--accent);
-  background:var(--surface);font-size:11.5px;line-height:1.5;color:var(--soft);
+  margin-top:2px;padding:10px 12px 10px 13px;border-left:2px solid var(--accent);
+  background:var(--surface);font-size:11.5px;line-height:1.55;color:var(--soft);
+  position:relative;
 }
+.thesis-head{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:5px;
+}
+.thesis-title{
+  font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);
+}
+.thesis-close{
+  background:transparent;border:1px solid transparent;border-radius:2px;
+  color:var(--faint);cursor:pointer;font-size:15px;line-height:1;padding:1px 5px;
+  transition:color .12s,border-color .12s;
+}
+.thesis-close:hover{color:var(--ink);border-color:var(--line)}
+.thesis p{margin:0}
+.thesis p+p{margin-top:5px}
 .thesis b{color:var(--ink);font-weight:600}
 
 /* ---------- GPU tier cards ---------- */
@@ -352,9 +370,14 @@ footer{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display
     </div>
   </header>
 
-  <!-- Concise RSI & agent saturation thesis directly under logo -->
-  <div class="thesis">
-    Built for <b>recursive self-improvement (RSI)</b> and autonomous research fleets under minimum cost and minimum cycle time. Left unguided, agents miss the open-weight frontier and under-utilize GPUs with tiny models; pick any hardware tier below to see the strongest model it can saturate and copy its deploy recipe.
+  <!-- Dismissible Why this project? card directly under logo -->
+  <div class="thesis" id="why-box">
+    <div class="thesis-head">
+      <span class="thesis-title">Why this project?</span>
+      <button class="thesis-close" id="why-close" type="button" aria-label="Dismiss forever" title="Dismiss and do not show again">&times;</button>
+    </div>
+    <p><b>This project is not for you to run frontier open-weight models on low-budget GPUs — it is for teaching agents to run them.</b></p>
+    <p>A core success metric of recursive self-improvement (RSI) is a cheaper and faster experiment cycle, where agents explore ideas and architectures at scale. In practice, an AI research agent spins up an A100 or RTX PRO 6000 yet only runs an old 3B model on it: useless in today's research even as a baseline, and a waste of hardware with VRAM utilization below 20% because the agent plays too conservatively. This catalog and its remote MCP teach agents to run the strongest model under the cheapest GPU and retain it as reusable knowledge.</p>
   </div>
 
   <!-- Modality switcher below thesis -->
@@ -575,6 +598,16 @@ document.getElementById("cnt-audio").textContent = DATA.audio.length;
   try { saved = localStorage.getItem("lbhp-theme") || "auto"; } catch(e){}
   apply(saved);
   btns.forEach(b => b.addEventListener("click", () => apply(b.dataset.t)));
+})();
+
+// Dismissible "Why this project?" card (persisted in localStorage)
+(function initWhyDismiss(){
+  const btn = document.getElementById("why-close");
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    document.documentElement.setAttribute("data-why-hidden", "1");
+    try { localStorage.setItem("lbhp-why-dismissed", "1"); } catch(e){}
+  });
 })();
 
 function curAll(){ return DATA[state.cat]; }
