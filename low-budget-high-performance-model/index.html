@@ -470,7 +470,7 @@ footer{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display
   </div>
 
   <footer>
-    <span>Artificial Analysis v5 / Arena Elo · us-central1 pricing · <a href="https://mcp.hanxiao.io" target="_blank" rel="noopener">mcp.hanxiao.io</a></span>
+    <span>Artificial Analysis v5 / Arena Elo · us-central1 pricing · <a href="https://mcp.hanxiao.io/low-budget" target="_blank" rel="noopener">mcp.hanxiao.io/low-budget</a></span>
     <a href="https://hanxiao.io" target="_blank" rel="noopener">hanxiao.io</a>
   </footer>
 </div>
@@ -478,19 +478,19 @@ footer{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display
 <div class="modal-bg" id="mcp-modal" role="dialog" aria-modal="true" aria-label="MCP Server">
   <div class="modal">
     <div class="modal-h">
-      <b>Remote MCP · https://mcp.hanxiao.io/mcp</b>
+      <b>Remote MCP · https://mcp.hanxiao.io/low-budget</b>
       <button class="modal-x" id="mcp-close" aria-label="Close">×</button>
     </div>
     <p>Query live Pareto recommendations and secret-free GCP deployment recipes (using <code>$ENV_VAR</code> placeholders) directly from any agent without cloning the repo.</p>
     <pre id="mcp-snippet"># Claude Code
-claude mcp add --transport http lbhp https://mcp.hanxiao.io/mcp
+claude mcp add --transport http low-budget https://mcp.hanxiao.io/low-budget
 
 # Generic MCP JSON (Cursor / Codex / Pi / Desktop)
 {
   "mcpServers": {
-    "lbhp": {
+    "low-budget": {
       "type": "http",
-      "url": "https://mcp.hanxiao.io/mcp"
+      "url": "https://mcp.hanxiao.io/low-budget"
     }
   }
 }</pre>
