@@ -266,6 +266,19 @@ footer code{color:var(--ink)}
 
   var state = {day:'all', access:'all', status:'any', q:''};
 
+  // Land on today in Sydney; outside the conference week, or on a day the page does not
+  // carry, it stays on All.
+  (function(){
+    var d = 0;
+    try {
+      var p = {};
+      new Intl.DateTimeFormat('en-AU', {timeZone:'Australia/Sydney', year:'numeric',
+        month:'2-digit', day:'2-digit'}).formatToParts(new Date()).forEach(function(x){ p[x.type] = x.value; });
+      if (+p.year === 2026 && +p.month === 12) d = +p.day;
+    } catch(e){}
+    if (d && rows.some(function(r){ return r.d === d; })) state.day = String(d);
+  })();
+
   function esc(s){return String(s).replace(/[&<>"]/g, function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 
   function accessLabel(a){
