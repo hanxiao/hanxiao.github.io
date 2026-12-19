@@ -139,13 +139,10 @@ header{padding:18px 0 12px;display:flex;align-items:center;justify-content:space
   cursor:help;transition:border-color .12s,color .12s,background .12s;
 }
 .cr-help:hover,.cr-help:focus-visible{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);outline:none}
-.tier-sku-row{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:10px;color:var(--soft)}
-.tier-sku{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tier-price{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:600;white-space:nowrap}
-.tier-vram{display:flex;align-items:center;gap:5px;font-size:9.5px;color:var(--faint);font-variant-numeric:tabular-nums}
-.vram-track{flex:1;height:3px;background:var(--line);border-radius:1px;overflow:hidden}
-.vram-fill{height:100%;background:var(--ink)}
-.tier-card[aria-pressed="true"] .vram-fill{background:var(--accent)}
+.tier-sku-row{display:flex;align-items:center;gap:6px;font-size:10px;color:var(--soft)}
+.tier-sku{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tier-vram-lbl{flex:none;color:var(--faint);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tier-price{flex:none;font-variant-numeric:tabular-nums;color:var(--accent);font-weight:600;white-space:nowrap}
 .tier-foot{display:flex;justify-content:space-between;align-items:baseline;font-size:10px;font-variant-numeric:tabular-nums;border-top:1px solid var(--line);padding-top:4px;color:var(--soft)}
 .tier-foot b{color:var(--ink);font-weight:700;font-size:11px}
 
@@ -812,7 +809,6 @@ function renderTiers(){
     const m = DATA.machines[mk];
     const recs = all.filter(r => r.machine_key === mk);
     const hr = getHourlyForMachine(m);
-    const vramPct = Math.round((m.vram_gb / 96) * 100);
     const gpuShort = m.gpu_name.replace("RTX PRO ", "RTX ");
     let leftStat = "", rightStat = "";
     if (state.cat === "llm") {
@@ -842,8 +838,7 @@ function renderTiers(){
     return `
       <button class="tier-card" data-mk="${mk}" aria-pressed="${state.tier === mk}" title="${m.gpu_name} · ${m.gcp_sku} · ${m.vram_gb} GB VRAM">
         <div class="tier-top"><span class="tier-gpu">${gpuShort}</span>${crBadge}</div>
-        <div class="tier-sku-row"><span class="tier-sku">${m.gcp_short}</span><span class="tier-price">$${hr.toFixed(2)}/h</span></div>
-        <div class="tier-vram"><span class="vram-track"><span class="vram-fill" style="width:${vramPct}%"></span></span><span>${m.vram_gb}G</span></div>
+        <div class="tier-sku-row"><span class="tier-sku">${m.gcp_short}</span><span class="tier-vram-lbl">${m.vram_gb}G</span><span class="tier-price">$${hr.toFixed(2)}/h</span></div>
         <div class="tier-foot"><span>${leftStat}</span><span>${rightStat}</span></div>
       </button>`;
   }).join("");
