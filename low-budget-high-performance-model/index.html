@@ -676,7 +676,7 @@ document.getElementById("cnt-audio").textContent = DATA.audio.length;
     btn.dataset.mode = mode;
     btn.title = `Theme: ${labels[mode]}`;
     btn.setAttribute("aria-label", `Theme: ${labels[mode]}`);
-    btn.querySelectorAll("svg").forEach(s => { s.hidden = s.dataset.t !== mode; });
+    btn.querySelectorAll("svg").forEach(s => { s.toggleAttribute("hidden", s.dataset.t !== mode); });
   }
   let saved = "auto";
   try { saved = localStorage.getItem("lbhp-theme") || "auto"; } catch(e){}
