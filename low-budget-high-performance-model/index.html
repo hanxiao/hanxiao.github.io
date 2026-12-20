@@ -950,14 +950,15 @@ function renderPareto(list){
 
   const xMin = Math.max(0.002, Math.min(...allCosts) * 0.72);
   const xMax = Math.max(...allCosts) * 1.32;
+  const dataMinY = Math.min(...allYs), dataMaxY = Math.max(...allYs);
   let yMin, yMax;
-  if (state.cat === "llm" && state.yMetric === "aa") { yMin = 0; yMax = 36; }
-  else if (state.cat === "llm" && state.yMetric === "swe") { yMin = 20; yMax = 96; }
-  else if (state.cat === "image" && state.yMetric === "elo") { yMin = 900; yMax = 1090; }
-  else if (state.cat === "audio" && state.yMetric === "elo") { yMin = 900; yMax = 1135; }
-  else if (state.cat === "video" && state.yMetric === "tier") { yMin = 0.5; yMax = 3.6; }
-  else if (isLogY) { yMin = Math.max(0.2, Math.min(...allYs) * 0.7); yMax = Math.max(...allYs) * 1.35; }
-  else { yMin = Math.min(...allYs) * 0.7; yMax = Math.max(...allYs) * 1.25; }
+  if (state.cat === "llm" && state.yMetric === "aa") { yMin = 0; yMax = Math.max(36, Math.ceil((dataMaxY + 2) / 5) * 5); }
+  else if (state.cat === "llm" && state.yMetric === "swe") { yMin = Math.min(20, Math.floor(dataMinY / 15) * 15); yMax = Math.max(96, Math.ceil((dataMaxY + 3) / 15) * 15); }
+  else if (state.cat === "image" && state.yMetric === "elo") { yMin = Math.min(900, Math.floor(dataMinY / 40) * 40); yMax = Math.max(1090, Math.ceil((dataMaxY + 15) / 40) * 40); }
+  else if (state.cat === "audio" && state.yMetric === "elo") { yMin = Math.min(900, Math.floor(dataMinY / 40) * 40); yMax = Math.max(1135, Math.ceil((dataMaxY + 15) / 40) * 40); }
+  else if (state.cat === "video" && state.yMetric === "tier") { yMin = Math.min(0.5, dataMinY - 0.4); yMax = Math.max(3.6, dataMaxY + 0.6); }
+  else if (isLogY) { yMin = Math.max(0.2, dataMinY * 0.7); yMax = dataMaxY * 1.35; }
+  else { yMin = dataMinY * 0.7; yMax = dataMaxY * 1.25; }
 
   const sx = v => P.l + ((Math.log10(v) - Math.log10(xMin)) / (Math.log10(xMax) - Math.log10(xMin))) * PW;
   const sy = v => isLogY
@@ -967,15 +968,22 @@ function renderPareto(list){
   const candX = [0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 3, 5, 8, 12, 16, 30, 60];
   const xTicks = candX.filter(v => v >= xMin && v <= xMax);
 
+  const tickRange = (start, step, lo, hi) => {
+    const t = [];
+    let v = start;
+    while (v - step >= lo) v -= step;
+    for (; v <= hi + 1e-9; v += step) if (v >= lo - 1e-9) t.push(Math.round(v * 1000) / 1000);
+    return t;
+  };
   let yTicks;
-  if (state.cat === "llm" && state.yMetric === "aa") yTicks = [5,10,15,20,25,30,35];
-  else if (state.cat === "llm" && state.yMetric === "swe") yTicks = [30,45,60,75,90];
+  if (state.cat === "llm" && state.yMetric === "aa") yTicks = tickRange(5, 5, Math.max(5, yMin), yMax);
+  else if (state.cat === "llm" && state.yMetric === "swe") yTicks = tickRange(30, 15, yMin, yMax);
   else if (state.cat === "llm" && state.yMetric === "ctx") yTicks = [65536,131072,262144,524288,1048576];
   else if (state.cat === "llm") yTicks = [15,30,60,120,250,500];
-  else if (state.cat === "image" && state.yMetric === "elo") yTicks = [920,960,1000,1040,1080];
-  else if (state.cat === "audio" && state.yMetric === "elo") yTicks = [920,960,1000,1040,1080,1120];
+  else if (state.cat === "image" && state.yMetric === "elo") yTicks = tickRange(920, 40, yMin, yMax);
+  else if (state.cat === "audio" && state.yMetric === "elo") yTicks = tickRange(920, 40, yMin, yMax);
   else if (state.cat === "image") yTicks = [10,50,200,1000,5000];
-  else if (state.cat === "video" && state.yMetric === "tier") yTicks = [1,2,3];
+  else if (state.cat === "video" && state.yMetric === "tier") yTicks = [1,2,3,4].filter(v => v >= yMin && v <= yMax);
   else if (state.cat === "video") yTicks = [5,10,15,20,25];
   else yTicks = [0.5,1,3,10,30,100,300];
 
