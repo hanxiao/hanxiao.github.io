@@ -2,7 +2,7 @@
 
 Describe what you are looking for, in any language. Omni finds it in your documents, code, photos, recordings and videos, and takes you to the page, line or moment. It runs entirely on your Mac. Once the model is downloaded, it works airgapped.
 
-Free and open source. v0.23.1, for Apple silicon and macOS 14 or later. Download: https://hanxiao.io/omni/Omni-0.23.1.dmg. Source: https://github.com/hanxiao/omni-macos
+Free and open source. v0.23.2, for Apple silicon and macOS 14 or later. Download: https://hanxiao.io/omni/Omni-0.23.2.dmg. Source: https://github.com/hanxiao/omni-macos
 
 ## Results point to the place in the file
 
@@ -253,7 +253,7 @@ The same benchmark on 9 Macs, medians, on an index of 946,568 passages, Omni v0.
 
 **What does Serving do?** It runs a local HTTP server (default port 51234) with /v1/search, embedding endpoints, OCR endpoints, source management under /v1/sources, and an MCP endpoint at /mcp. Turn it on in Settings > Serving or with the toolbar's network button.
 
-**How do I connect Claude Code or another MCP client?** In Settings > Serving, click MCP for a ready-made config, for example: claude mcp add --transport http omni http://127.0.0.1:51234/mcp.
+**How do I connect Claude Code or another MCP client?** In Settings > Serving, click MCP for a ready-made config, for example: claude mcp add --transport http omni http://127.0.0.1:51234/mcp. Claude Desktop installs Omni from the .mcpb file of the latest release instead, and needs no server.
 
 **Which MCP tools are available?** Twelve: search, search_inline, read_file, file_status, tag_image, ocr, decide (while the decision model is installed), get_linked_file, list_sources, add_source, pause_source, and remove_source. They return paths, scores, the passage that matched, tags, and transcripts; read_file returns a document's text by page, line, or offset, including Word, Pages, Keynote, PowerPoint, Excel, and Numbers files, a slide or a sheet at a time, and an image as a JPEG.
 
