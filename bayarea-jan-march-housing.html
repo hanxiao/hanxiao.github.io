@@ -1055,14 +1055,14 @@ function render(){
 }
 
 /* ---------- map ---------- */
-let activeMap = null, markerLayer = null, markerById = {}, clusterLayer = null, tileLayer = null, tilesFailed = 0, tileFallbackUsed = false, landmarksLayer = null, landmarksOn = true;
+let activeMap = null, markerLayer = null, markers = {}, clusterLayer = null, tileLayer = null, tilesFailed = 0, tileFallbackUsed = false, landmarksLayer = null, landmarksOn = true;
 function initMap(){
   activeMap = L.map('map', {zoomControl:true, attributionControl:true, preferCanvas:false}).setView([37.56, -122.20], 9);
   const gmaps = L.tileLayer('https://mt{s}.google.com/vt/lyrs=m&hl=en&x={x}&y={y}&z={z}', {subdomains:['0','1','2','3'], maxZoom:20, attribution:'Map data ©2026 Google'});
   const carto = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {subdomains:'abcd', maxZoom:20, attribution:'© OpenStreetMap contributors © CARTO'});
   gmaps.on('tileerror', ()=>{ tilesFailed++; if(tilesFailed>=3 && !tileFallbackUsed){ tileFallbackUsed=true; activeMap.removeLayer(gmaps); carto.addTo(activeMap); const n=document.getElementById('mapnote'); n.textContent=t('mapFallback'); n.classList.add('on'); } });
   gmaps.addTo(activeMap); tileLayer = gmaps;
-  clusterLayer = L.markerClusterGroup({maxClusterRadius:44, showCoverageOnHover:false, spiderfyOnMaxZoom:true, disableClusteringAtZoom:17, zoomToBoundsOnClick:true, iconCreateFunction: clusterIcon});
+  clusterLayer = L.markerClusterGroup({maxClusterRadius: function(z){ var mob = window.matchMedia('(max-width:899px)').matches; return mob ? (z <= 10 ? 70 : 48) : (z <= 10 ? 50 : 42); }, showCoverageOnHover:false, spiderfyOnMaxZoom:true, disableClusteringAtZoom:17, zoomToBoundsOnClick:true, iconCreateFunction: clusterIcon});
   activeMap.addLayer(clusterLayer);
   landmarksLayer = L.layerGroup().addTo(activeMap);
   LANDMARKS.forEach(lm=>{
@@ -1093,26 +1093,21 @@ function renderMap(list){
   if(!activeMap) return;
   const have = list.filter(d=>d.lat!=null && d.lng!=null);
   const keepIds = new Set(have.map(d=>d.id));
-  // remove markers not in list, add new
-  clusterLayer.eachLayer(m=>{ if(!keepIds.has(m.options.lid)) clusterLayer.removeLayer(m); });
-  const existing = {}; clusterLayer.eachLayer(m=>{ existing[m.options.lid]=m; });
+  Object.keys(markers).forEach(id=>{ if(!keepIds.has(id)){ clusterLayer.removeLayer(markers[id]); delete markers[id]; } });
   have.forEach(d=>{
-    let m = existing[d.id];
+    let m = markers[d.id];
     if(!m){
       m = L.marker([d.lat, d.lng], {icon: makeIcon(d, state.sel===d.id, state.hov===d.id), lid: d.id, listingPrice: d.monthly, keyboard:false});
       m.on('click', ()=>selectCard(d.id));
       m.on('mouseover', ()=>hoverMarker(d.id,1));
       m.on('mouseout', ()=>hoverMarker(d.id,0));
-      markerById[d.id]=m;
+      markers[d.id]=m;
       clusterLayer.addLayer(m);
     } else {
-      m.options.icon = makeIcon(d, state.sel===d.id, state.hov===d.id);
-      if(state.sel===d.id || state.hov===d.id) m.setZIndexOffset(1000); else m.setZIndexOffset(0);
-      m.setIcon(m.options.icon);
+      m.setIcon(makeIcon(d, state.sel===d.id, state.hov===d.id));
     }
   });
-  markerById = {};
-  clusterLayer.eachLayer(m=>{ markerById[m.options.lid]=m; });
+  if(clusterLayer.refreshClusters) clusterLayer.refreshClusters();
 }
 function fitToList(list){
   if(!activeMap || state.view!=='map') return;
@@ -1134,7 +1129,7 @@ function selectCard(id, ev){
   updateGmapsBtn();
   document.querySelectorAll('.pcard').forEach(c=>c.classList.toggle('on', c.id==='card-'+id));
   updateMarkerStyles();
-  const m = markerById[id];
+  const m = markers[id];
   if(activeMap && m){
     clusterLayer.zoomToShowLayer(m, ()=>{ activeMap.panTo(m.getLatLng(), {animate:true, duration:.35}); });
   }
@@ -1159,12 +1154,13 @@ function hoverMarker(id, on){
 }
 function updateMarkerStyles(){
   DATA.forEach(d=>{
-    const m = markerById[d.id]; if(!m) return;
+    const m = markers[d.id]; if(!m) return;
     const sel = state.sel===d.id, hov = state.hov===d.id;
     m.setIcon(makeIcon(d, sel, hov));
     m.setZIndexOffset(sel||hov ? 1200 : 0);
     const el = m.getElement(); if(el){ el.classList.toggle('sel', sel); el.classList.toggle('hov', hov); }
   });
+  if(clusterLayer.refreshClusters) clusterLayer.refreshClusters();
   document.querySelectorAll('.pcard').forEach(c=>{ const id=c.id.slice(5); c.classList.toggle('on', id===state.sel); c.classList.toggle('hov', id===state.hov); });
 }
 
