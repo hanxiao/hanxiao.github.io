@@ -1062,7 +1062,7 @@ function initMap(){
   const carto = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {subdomains:'abcd', maxZoom:20, attribution:'© OpenStreetMap contributors © CARTO'});
   gmaps.on('tileerror', ()=>{ tilesFailed++; if(tilesFailed>=3 && !tileFallbackUsed){ tileFallbackUsed=true; activeMap.removeLayer(gmaps); carto.addTo(activeMap); const n=document.getElementById('mapnote'); n.textContent=t('mapFallback'); n.classList.add('on'); } });
   gmaps.addTo(activeMap); tileLayer = gmaps;
-  clusterLayer = L.markerClusterGroup({maxClusterRadius: function(z){ var mob = window.matchMedia('(max-width:899px)').matches; return mob ? (z <= 10 ? 70 : 48) : (z <= 10 ? 50 : 42); }, showCoverageOnHover:false, spiderfyOnMaxZoom:true, disableClusteringAtZoom:17, zoomToBoundsOnClick:true, iconCreateFunction: clusterIcon});
+  clusterLayer = L.markerClusterGroup({maxClusterRadius: function(z){ return z <= 10 ? 64 : 44; }, showCoverageOnHover:false, spiderfyOnMaxZoom:true, disableClusteringAtZoom:17, zoomToBoundsOnClick:true, iconCreateFunction: clusterIcon});
   activeMap.addLayer(clusterLayer);
   landmarksLayer = L.layerGroup().addTo(activeMap);
   LANDMARKS.forEach(lm=>{
