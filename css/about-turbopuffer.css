@@ -148,6 +148,19 @@
   border: none !important;
 }
 
+.about-page .post-block .social-links .social-link-sponsor {
+  display: inline-flex !important;
+  align-items: center;
+  line-height: 1;
+}
+
+.about-page .post-block .social-links .social-link-sponsor svg {
+  width: 1.35em;
+  height: 1.35em;
+  fill: currentColor;
+  display: block;
+}
+
 /* === Links: faint hairline underline === */
 .about-page .post-content a {
   color: var(--ap-accent) !important;
