@@ -2,7 +2,7 @@
 
 Documents, photos, audio and video. All on your Mac's GPU or Neural Engine (ANE).
 
-Free and open source. v0.24.0, for Apple silicon and macOS 14 or later. Download: https://hanxiao.io/omni/Omni-0.24.0.dmg. Source: https://github.com/hanxiao/omni-macos
+Free and open source. v0.24.1, for Apple silicon and macOS 14 or later. Download: https://hanxiao.io/omni/Omni-0.24.1.dmg. Source: https://github.com/hanxiao/omni-macos
 
 ## Results point to the place in the file
 
