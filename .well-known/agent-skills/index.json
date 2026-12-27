@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "omni-local-search",
+      "type": "skill-md",
+      "description": "Semantic search over the user's own files - text, code, PDFs, images, audio and video - through the Omni app on this Mac. Use it when the user asks to find, locate or recall their own files by content: find my notes about X, that invoice from February, photos of the beach.",
+      "url": "https://hanxiao.io/omni/SKILL.md",
+      "digest": "sha256:c8d37ecd5ecaf987640692b8e6447a31b2500fa54e3dae2f3c3e0fcba61ad7d5"
+    }
+  ]
+}
