@@ -2,7 +2,7 @@
 
 Documents, photos, audio and video. All on your Mac's GPU or Neural Engine (ANE).
 
-Free and open source. v0.25.1, for Apple silicon and macOS 14 or later. Download: https://hanxiao.io/omni/Omni-0.25.1.dmg. Source: https://github.com/hanxiao/omni-macos
+Free and open source. v0.25.2, for Apple silicon and macOS 14 or later. Download: https://hanxiao.io/omni/Omni-0.25.2.dmg. Source: https://github.com/hanxiao/omni-macos
 
 ## Results point to the place in the file
 
@@ -83,7 +83,7 @@ Indexing, search, tagging and OCR run on the Mac. There is no account and no ana
 | Once a day | Asks this site whether there is a newer version, and downloads it if you say so. |
 | If you link a Mac | Your Macs talk to each other, encrypted, with keys pinned when you link them. |
 | If you connect an agent | Omni answers it on the Mac. What a cloud agent reads, it takes to its own service, as with any file you give it. |
-| If you share a benchmark | Sends the timings with your chip, memory and macOS version. Off by default. |
+| If you share a benchmark | Sends the timings and running conditions with your chip, memory and macOS version. Off by default. |
 
 ## Speed
 
