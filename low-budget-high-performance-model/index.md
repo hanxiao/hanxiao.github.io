@@ -36,7 +36,7 @@ Interactive explorer: https://hanxiao.io/low-budget-high-performance-model/. Age
 
 | Model | AA v5 | Quant | Speculation | Context | Decode on / off | $/M best | Recipe |
 | --- | ---: | --- | --- | ---: | --- | ---: | --- |
-| Qwen4-35B-A3B | 25.0 | UD-IQ2_XXS (11.9 GB + 11.5 GB Engram CPU) | draft-mtp n=2 | 244,224 | 55.0 / 56.8 | $1.55 | `t4-qwen4-35b-a3b-iq2xxs` |
+| Qwen4-35B-A3B | 25.0 | UD-IQ2_XXS (12.4 GB + 11.5 GB Engram CPU) | draft-mtp n=2 | 206,592 | 63.0 / 62.8 | $1.40 | `t4-qwen4-35b-a3b-iq2xxs` |
 | Inkling-2-Mini | 20.1 | UD-Q2_K_XL (9.1 GB) | draft-dspark n=3 | 450,560 | 31.5 / 31.5 | $2.79 | `t4-inkling-q2` |
 | Inkling-2-Mini | 20.1 | UD-IQ3_XXS (11.7 GB) | draft-dspark n=3 | 264,192 | 29.5 / 29.3 | $2.98 | `t4-inkling-iq3` |
 | Qwen3.8-27B | 20.1 | UD-Q2_K_XL (10.0 GB) | draft-mtp n=4 | 196,864 | 14.2 / 17.0 | $5.18 | `t4-qwen38-27b-q2` |
