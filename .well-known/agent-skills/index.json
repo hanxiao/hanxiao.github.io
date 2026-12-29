@@ -4,9 +4,9 @@
     {
       "name": "omni-local-search",
       "type": "skill-md",
-      "description": "Semantic search over the user's own files - text, code, PDFs, images, audio and video - through the Omni app on this Mac. Use it when the user asks to find, locate or recall their own files by content: find my notes about X, that invoice from February, photos of the beach.",
+      "description": "Semantic search over the user's own files on this Mac - text, code, PDFs, images, audio and video - through the Omni app. Use it when the user asks to find, locate or recall their own files by content, such as my notes about X, that invoice from February or photos of the beach.",
       "url": "https://hanxiao.io/omni/SKILL.md",
-      "digest": "sha256:c8d37ecd5ecaf987640692b8e6447a31b2500fa54e3dae2f3c3e0fcba61ad7d5"
+      "digest": "sha256:2b020f8876ba5fc885b4a83d7a0c4783033a7877d44f5c83a1b8a3c85f0e518b"
     }
   ]
 }
