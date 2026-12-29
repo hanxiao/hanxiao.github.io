@@ -6,6 +6,8 @@
 
 - [Omni for Mac](https://hanxiao.io/omni/llms.txt) (omni-macos): a free, open source Mac app for semantic search over local files: documents, code, scans, photos, audio and video. Agents use the same search through an MCP server, a command line or HTTP; this file says how to set it up
 - [The Omni skill](https://hanxiao.io/omni/SKILL.md): the same as a SKILL.md
+- [Low-Budget High-Performance GPU Recipes](https://hanxiao.io/low-budget-high-performance-model/llms.txt) (low-budget-high-performance): verified GCP GPU Pareto frontier and self-contained serving recipes for open-weight LLM, image, video and audio models. Agents query the live catalog over a remote Streamable HTTP MCP server at https://mcp.hanxiao.io/low-budget
+- [The Low-Budget GPU Recipes skill](https://hanxiao.io/low-budget-high-performance-model/SKILL.md): the same as a SKILL.md
 - [jy-crpg-bench](https://hanxiao.io/jy-crpg-bench/): models play a 1996 role-playing game with only the screen and the keyboard, every session on video
 - [Source code](https://github.com/hanxiao)
 

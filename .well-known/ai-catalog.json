@@ -1,0 +1,10 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:hanxiao.io:mcp:low-budget",
+      "type": "application/mcp-server-card+json",
+      "url": "https://mcp.hanxiao.io/low-budget/server-card"
+    }
+  ]
+}

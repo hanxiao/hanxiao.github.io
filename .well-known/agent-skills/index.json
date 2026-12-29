@@ -7,6 +7,13 @@
       "description": "Semantic search over the user's own files on this Mac - text, code, PDFs, images, audio and video - through the Omni app. Use it when the user asks to find, locate or recall their own files by content, such as my notes about X, that invoice from February or photos of the beach.",
       "url": "https://hanxiao.io/omni/SKILL.md",
       "digest": "sha256:840c6e0e48c4e4034d63776a6264012dfb3dbdea66b859096f1763828f2b010e"
+    },
+    {
+      "name": "low-budget-high-performance",
+      "type": "skill-md",
+      "description": "Find the cheapest verified GCP GPU tier and self-contained serving recipe for open-weight LLM, Image, Video, and Audio models through the low-budget-high-performance MCP server.",
+      "url": "https://hanxiao.io/low-budget-high-performance-model/SKILL.md",
+      "digest": "sha256:6b8e78d7eb553b1ab37be7a904cd5991bbfa4ad2dc56f973bfa97fd471ff1a9f"
     }
   ]
 }
