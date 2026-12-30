@@ -2,7 +2,7 @@
 
 > GCP GPU Pareto frontier and verified serving recipes across LLM, Image, Video, Audio, and Jina AI.
 
-198 verified serving recipes (118 LLM, 25 Image, 10 Video, 23 Audio, 22 Jina AI) across 8 GCP GPU tiers in us-central1. Lowest rates use Spot where available, Flex-Start or on-demand otherwise, and the Cloud Run active rate for serverless. Measurements: 2026-12-01, 2026-12-02, 2026-12-05, 2026-12-09, 2026-12-18, 2026-12-27, 2026-12-29.
+208 verified serving recipes (118 LLM, 25 Image, 10 Video, 23 Audio, 32 Jina AI) across 8 GCP GPU tiers in us-central1. Lowest rates use Spot where available, Flex-Start or on-demand otherwise, and the Cloud Run active rate for serverless. Measurements: 2026-12-01, 2026-12-02, 2026-12-05, 2026-12-09, 2026-12-18, 2026-12-27, 2026-12-29.
 
 ## Connect
 
@@ -112,6 +112,8 @@ Resources:
 | Model | GPU | 5-Bench | MTEB | tok/s | Peak VRAM | $/1M tok | Recipe |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | jina-embeddings-v5.1-omni-nano | RTX PRO 6000 ×¼ (g4-quarter) | 53.3 | 65.5 | 92,440.7 | 7.80 GB | $0.0016 | `g4-quarter-jina-embed-v51-nano-merged` |
+| jina-embeddings-v5.1-omni-nano | RTX PRO 6000 ×½ (g4-half) | 53.3 | 65.5 | 135,810.6 | 0.97 GB | $0.0022 | `g4-half-jina-embed-v51-nano-gguf-q8-0` |
+| jina-embeddings-v5.1-omni-nano | L4 (l4) | 53.3 | 65.5 | 63,742.5 | 0.85 GB | $0.0022 | `l4-jina-embed-v51-nano-gguf-q8-0` |
 | jina-embeddings-v5.1-omni-small | RTX PRO 6000 ×¼ (g4-quarter) | 56.2 | 67.1 | 21,727.6 | 15.27 GB | $0.0068 | `g4-quarter-jina-embed-v51-small-merged` |
 | jina-embeddings-v5.1-omni-small | RTX PRO 6000 ×½ (g4-half) | 56.2 | 67.1 | 22,614.7 | 17.96 GB | $0.0131 | `g4-half-jina-embed-v51-small` |
 
@@ -121,6 +123,7 @@ Resources:
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | jina-reranker-v3.5 | RTX PRO 6000 ×¼ (g4-quarter) | 63.2 | 74.1 | 298.86 | 9.83 GB | $0.4939 | `g4-quarter-jina-reranker-v35` |
 | jina-reranker-v3.5 | RTX PRO 6000 ×½ (g4-half) | 63.2 | 74.1 | 556.16 | 9.99 GB | $0.5308 | `g4-half-jina-reranker-v35` |
+| jina-reranker-v3.5 | T4 (t4) | 63.2 | 74.1 | 87.74 | 7.10 GB | $1.0033 | `t4-jina-reranker-v35-gguf-q8-0` |
 
 #### OCR
 
