@@ -1,8 +1,8 @@
 # Low-Budget High-Performance GPU Recipes
 
-> GCP GPU Pareto frontier and verified serving recipes across LLM, Image, Video, and Audio.
+> GCP GPU Pareto frontier and verified serving recipes across LLM, Image, Video, Audio, and Jina AI.
 
-176 verified serving recipes (118 LLM, 25 Image, 10 Video, 23 Audio) across 8 GCP GPU tiers in us-central1. Lowest rates use Spot where available, Flex-Start or on-demand otherwise, and the Cloud Run active rate for serverless. Measurements: 2026-12-01, 2026-12-02, 2026-12-05, 2026-12-09, 2026-12-18, 2026-12-27.
+198 verified serving recipes (118 LLM, 25 Image, 10 Video, 23 Audio, 22 Jina AI) across 8 GCP GPU tiers in us-central1. Lowest rates use Spot where available, Flex-Start or on-demand otherwise, and the Cloud Run active rate for serverless. Measurements: 2026-12-01, 2026-12-02, 2026-12-05, 2026-12-09, 2026-12-18, 2026-12-27, 2026-12-29.
 
 ## Connect
 
@@ -47,13 +47,14 @@ curl -s https://mcp.hanxiao.io/low-budget \
 | Tool | Purpose |
 | --- | --- |
 | `list_gpus` | Survey all 8 GCP GPU tiers with NVIDIA GPU, GCP SKU, VRAM, RAM, OD/Flex/Spot $/h, and per-modality capability ceilings |
-| `recommend_model` | Solve min_cost(max_perf(model)) for a modality, GPU, budget, VRAM, task, vision/edit/I2V/clone, or context constraint |
+| `recommend_model` | Solve min_cost(max_perf(model)) for a modality including Jina AI embeddings, reranker, OCR, and decision, GPU, budget, VRAM, task, vision/edit/I2V/clone, or context constraint |
 | `get_recipe` | Return self-contained gcloud, serving, and teardown commands or Cloud Run YAML using `$ENV_VAR` placeholders and a `required_env_vars` checklist |
 
 Resources:
 
-- `lbhp://catalog`: full sanitized catalog with machines, recipes, and media tables
+- `lbhp://catalog`: full sanitized catalog with machines, recipes, media, and Jina AI tables
 - `lbhp://frontier/llm`: compact AA v5 vs $/M output token frontier
+- `lbhp://frontier/jina`: compact per-task Jina AI frontier for embeddings, reranker, OCR, and decision
 
 ## Hardware tiers
 
@@ -103,6 +104,38 @@ Resources:
 | --- | --- | --- | ---: | ---: | ---: | ---: | :---: | --- |
 | Kokoro 82M | tts | RTX PRO 6000 ×¼ (g4-quarter) | 1060 | 112.60 | $0.0047 | $0.09 | no | `g4-quarter-tts-kokoro-82m` |
 | Phonon 31M | tts | RTX PRO 6000 ×½ (g4-half) | 1108 | 15.38 | $0.0691 | $1.05 | no | `g4-half-tts-phonon-31m` |
+
+### Jina AI
+
+#### Embeddings
+
+| Model | GPU | 5-Bench | MTEB | tok/s | Peak VRAM | $/1M tok | Recipe |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| jina-embeddings-v5.1-omni-nano | RTX PRO 6000 ×¼ (g4-quarter) | 53.3 | 65.5 | 92,440.7 | 7.80 GB | $0.0016 | `g4-quarter-jina-embed-v51-nano-merged` |
+| jina-embeddings-v5.1-omni-small | RTX PRO 6000 ×¼ (g4-quarter) | 56.2 | 67.1 | 21,727.6 | 15.27 GB | $0.0068 | `g4-quarter-jina-embed-v51-small-merged` |
+| jina-embeddings-v5.1-omni-small | RTX PRO 6000 ×½ (g4-half) | 56.2 | 67.1 | 22,614.7 | 17.96 GB | $0.0131 | `g4-half-jina-embed-v51-small` |
+
+#### Reranker
+
+| Model | GPU | BEIR | MIRACL | pairs/s | Peak VRAM | $/1M pairs | Recipe |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| jina-reranker-v3.5 | RTX PRO 6000 ×¼ (g4-quarter) | 63.2 | 74.1 | 298.86 | 9.83 GB | $0.4939 | `g4-quarter-jina-reranker-v35` |
+| jina-reranker-v3.5 | RTX PRO 6000 ×½ (g4-half) | 63.2 | 74.1 | 556.16 | 9.99 GB | $0.5308 | `g4-half-jina-reranker-v35` |
+
+#### OCR
+
+| Model | GPU | olmOCR | OmniDoc | pages/s | Peak VRAM | $/1k pages | Recipe |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| jina-ocr-v1 | RTX PRO 6000 ×1 (g4-full) | 83.4 | 91.1 | 4.619 | 85.93 GB | $0.1111 | `g4-full-jina-ocr-v1-fastmtp` |
+
+#### Decision
+
+| Model | GPU | Decision Idx | Sec Idx | q/s | Peak VRAM | $/1M q | Recipe |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| jina-decision-v1 | RTX PRO 6000 ×¼ (g4-quarter) | 69.6 | 82.2 | 110.61 | 22.13 GB | $1.3345 | `g4-quarter-jina-decision-v1-nvfp4` |
+| jina-decision-v1 | RTX PRO 6000 ×½ (g4-half) | 69.6 | 82.2 | 216.67 | 45.46 GB | $1.3625 | `g4-half-jina-decision-v1-nvfp4` |
+| jina-decision-v1 | RTX PRO 6000 ×1 (g4-full) | 69.6 | 82.2 | 303.29 | 90.33 GB | $1.6926 | `g4-full-jina-decision-v1-nvfp4` |
+| jina-decision-v1 | RTX PRO 6000 ×1 (g4-full) | 69.8 | 82.3 | 220.44 | 89.48 GB | $2.3288 | `g4-full-jina-decision-v1-bf16` |
 
 ## Teardown
 
