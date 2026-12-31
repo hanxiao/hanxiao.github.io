@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# Profile for AI agents: https://hanxiao.io/llms.txt
 Sitemap: https://hanxiao.io/sitemap.xml

@@ -2,6 +2,24 @@
 
 > VP of AI at Elastic, founder and former CEO of Jina AI, creator of Fashion-MNIST. This site holds his software, papers and talks.
 
+## Profile
+
+- Name: Han Xiao, Ph.D. (肖涵)
+- Role: VP of AI at Elastic (NYSE: ESTC)
+- Founder and former CEO of Jina AI; Elastic acquired Jina AI in October 2025
+- Creator of Fashion-MNIST, a standard computer vision benchmark with 15,000+ citations
+- Ph.D. at Technical University of Munich on adversarial and robust non-parametric Bayesian learning
+- Before Jina AI: search at Tencent and Zalando
+- Based in Sunnyvale, California
+- Google Scholar: https://scholar.google.com/citations?user=jp7swwIAAAAJ
+- ORCID: https://orcid.org/0000-0003-0259-5688
+- DBLP: https://dblp.org/pid/98/627-2.html
+- LinkedIn: https://www.linkedin.com/in/hxiao87
+- GitHub: https://github.com/hanxiao
+- X: https://x.com/hxiao
+- YouTube: https://www.youtube.com/@xhresearch
+- This profile as Markdown: https://hanxiao.io/index.md
+
 ## Software
 
 - [Omni for Mac](https://hanxiao.io/omni/llms.txt) (omni-macos): a free, open source Mac app for semantic search over local files: documents, code, scans, photos, audio and video. Agents use the same search through an MCP server, a command line or HTTP; this file says how to set it up
@@ -16,4 +34,4 @@
 - [Publications](https://hanxiao.io/): the full list, with links
 - [omni-macos: On-Device Omni-Modal Search on Apple Silicon](https://arxiv.org/abs/2608.05543)
 - [Search is test-time compute](https://hanxiao.io/elasticon-sf-2026/), ElasticON AI San Francisco, November 2026
-- [Autoresearch and test-time compute for information retrieval](https://hanxiao.io/aie-sf-2026/)
+- [Autoresearch and test-time computation for information retrieval](https://hanxiao.io/aie-sf-2026/)
