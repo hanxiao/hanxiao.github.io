@@ -1,8 +1,10 @@
 # Han Xiao, Ph.D.
 
-> VP of AI at Elastic. Founder and former CEO of Jina AI. Creator of Fashion-MNIST.
+> Han Xiao (肖涵), Ph.D. — Vice President of AI at Elastic, founder and former CEO of Jina AI, creator of Fashion-MNIST.
 
-Also written 肖涵. [X](https://x.com/hxiao) · [LinkedIn](https://www.linkedin.com/in/hxiao87) · [GitHub](https://github.com/hanxiao) · [Google Scholar](https://scholar.google.com/citations?user=jp7swwIAAAAJ) · [ORCID](https://orcid.org/0000-0003-0259-5688) · [DBLP](https://dblp.org/pid/98/627-2.html) · [YouTube](https://www.youtube.com/@xhresearch)
+Also written 肖涵. [X](https://x.com/hxiao) · [LinkedIn](https://www.linkedin.com/in/hxiao87) · [GitHub](https://github.com/hanxiao) · [Google Scholar](https://scholar.google.com/citations?user=jp7swwIAAAAJ) · [ORCID](https://orcid.org/0000-0003-0259-5688) · [DBLP](https://dblp.org/pid/98/627-2.html) · [YouTube](https://www.youtube.com/@xhresearch) · [Hugging Face](https://huggingface.co/hanxiao) · [OpenReview](https://openreview.net/profile?id=~Han_Xiao8) · [Semantic Scholar](https://www.semanticscholar.org/author/Han-Xiao/2264006182) · [Crunchbase](https://www.crunchbase.com/person/han-xiao) · [alphaXiv](https://www.alphaxiv.org/@han-xiao-4)
+
+Vice President of AI at Elastic. Founded Jina AI in 2020 (jina.ai/about-us: "Founded in 2020 by Han Xiao"), acquired by Elastic in October 2025. Full profile, publications and media: https://hanxiao.io/llms-full.txt
 
 I’m VP of AI at Elastic. I started [Jina AI](https://jina.ai) in 2020 and ran it as CEO until [Elastic (NYSE: ESTC) acquired us in October 2025](https://ir.elastic.co/News--Events/news/news-details/2025/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search/default.aspx). Before that I worked on search at Tencent and Zalando. I created [Fashion-MNIST](https://scholar.google.com/scholar?q=Fashion-MNIST), now a standard computer vision benchmark with 15,000+ citations, and did my Ph.D. at TU Munich on [adversarial and robust non-parametric Bayesian learning](https://mediatum.ub.tum.de/1227668).
 
@@ -46,8 +48,8 @@ I’ve lived and worked across the SF Bay Area, Berlin, Munich, Taipei, Beijing,
 - Adversarial Label Flips Attack on Support Vector Machines, 2012 [ECAI 2012](https://dl.acm.org/doi/10.5555/3007337.3007488)
 - Evasion Attack on Multi-Class Linear Classifier, 2012 [PAKDD 2012](https://link.springer.com/chapter/10.1007/978-3-642-30217-6_18)
 - Supervised Topic Transition Model for Detecting Malicious System Call Sequences, 2011 [SIGKDD Workshop 2011](https://dl.acm.org/doi/10.1145/2023568.2023577)
-- Toward Artificial Synesthesia: Linking Pictures and Sounds via Words, 2010 [NIPS Workshop 2010](https://www.sec.in.tum.de/i20/publications/toward-artificial-synesthesia-linking-images-and-sounds-via-words/@@download/file/Xiao_Stibor_NIPS2010_Workshop.pdf)
-- Efficient Collapsed Gibbs Sampling For Latent Dirichlet Allocation, 2010 [ACML 2010](http://proceedings.mlr.press/v13/xiao10a/xiao10a.pdf)
+- Toward Artificial Synesthesia: Linking Pictures and Sounds via Words, 2010 [NIPS Workshop 2010](https://stibor.net/papers/2010/Xiao_Stibor_NIPS2010_Workshop.pdf)
+- Efficient Collapsed Gibbs Sampling For Latent Dirichlet Allocation, 2010 [ACML 2010](https://proceedings.mlr.press/v13/xiao10a/xiao10a.pdf)
 
 ## Media Coverages
 
@@ -74,4 +76,4 @@ I’ve lived and worked across the SF Bay Area, Berlin, Munich, Taipei, Beijing,
 - Search is test-time compute [AIE SF](https://hanxiao.io/aie-sf-2026/) [Tencent](https://hanxiao.io/tencent-elastic-search-ai-2026/) [ElasticON SF](https://hanxiao.io/elasticon-sf-2026/)
 - My personal YouTube channel for research ideas and drafts [@xhresearch](https://www.youtube.com/@xhresearch)
 
-Page: https://hanxiao.io/ · This Markdown: https://hanxiao.io/index.md · For AI agents: https://hanxiao.io/llms.txt
+Page: https://hanxiao.io/ · This Markdown: https://hanxiao.io/index.md · For AI agents: https://hanxiao.io/llms.txt · Full profile: https://hanxiao.io/llms-full.txt

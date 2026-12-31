@@ -1,9 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hanxiao.io/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://hanxiao.io/low-budget-high-performance-model/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://hanxiao.io/low-budget-high-performance-model/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://hanxiao.io/elasticon-sf-2026/</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://hanxiao.io/jy-crpg-bench/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://hanxiao.io/jy-crpg-bench/en/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://hanxiao.io/tencent-elastic-search-ai-2026/</loc><lastmod>2026-08-20</lastmod></url>
   <url><loc>https://hanxiao.io/aie-sf-2026/</loc><lastmod>2026-07-01</lastmod></url>
+  <url><loc>https://hanxiao.io/neurips-2026-sydney-socials/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://hanxiao.io/one-liner-tests/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://hanxiao.io/needle-in-haystack-world/</loc><lastmod>2026-11-06</lastmod></url>
+  <url><loc>https://hanxiao.io/security-paper-library/</loc><lastmod>2026-10-22</lastmod></url>
+  <url><loc>https://hanxiao.io/all-about-jev/</loc><lastmod>2026-09-27</lastmod></url>
+  <url><loc>https://hanxiao.io/us-china-open-weights-2026/</loc><lastmod>2026-09-03</lastmod></url>
+  <url><loc>https://hanxiao.io/qwen38-agentic-search-2026/</loc><lastmod>2026-08-16</lastmod></url>
+  <url><loc>https://hanxiao.io/jina-ai-employees/</loc><lastmod>2026-08-12</lastmod></url>
+  <url><loc>https://hanxiao.io/ttc-embedding-image-tagging-2026/</loc><lastmod>2026-07-22</lastmod></url>
+  <url><loc>https://hanxiao.io/topk-jina-v4-multivec/</loc><lastmod>2026-07-02</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/01-what-is-futures.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/02-us-futures-landscape.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/03-contract-specs.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/04-broker-platform.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/05-margin-leverage.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/06-settlement-rollover.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/07-tick-pnl.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/08-hours-liquidity.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/09-macro-drivers.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/10-pricing-basis.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/11-technical-analysis.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/12-order-flow.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/13-trend-meanrev.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/14-spreads-hedging.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/15-options-basics.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/16-greeks-volatility.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/17-options-strategies.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/18-options-on-futures.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/19-asset-comparison.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/20-position-sizing.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/21-risk-management.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/22-psychology.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/23-systematic-backtest.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/24-micro-emini.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/25-algo-automation.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/26-llm-agent-era.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/27-ai-trading-workflow.html</loc><lastmod>2026-06-22</lastmod></url>
+  <url><loc>https://hanxiao.io/future-trading/28-roadmap-mastery.html</loc><lastmod>2026-06-22</lastmod></url>
 </urlset>

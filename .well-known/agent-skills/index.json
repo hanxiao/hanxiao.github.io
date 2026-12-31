@@ -13,7 +13,7 @@
       "type": "skill-md",
       "description": "Find the cheapest verified GCP GPU tier and self-contained serving recipe for open-weight LLM, Image, Video, and Audio models through the low-budget-high-performance MCP server.",
       "url": "https://hanxiao.io/low-budget-high-performance-model/SKILL.md",
-      "digest": "sha256:6b8e78d7eb553b1ab37be7a904cd5991bbfa4ad2dc56f973bfa97fd471ff1a9f"
+      "digest": "sha256:2bfaad01bfff125245701ff0dfa13cccb6556d2386e92cee59a1744bedad875d"
     }
   ]
 }

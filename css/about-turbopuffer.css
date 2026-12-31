@@ -148,6 +148,16 @@
   border: none !important;
 }
 
+.about-page .post-block .social-links .social-link {
+  position: relative;
+}
+
+.about-page .post-block .social-links .social-link::after {
+  content: "";
+  position: absolute;
+  inset: -7px -4px;
+}
+
 .about-page .post-block .social-links .social-link-sponsor {
   display: inline-flex !important;
   align-items: center;

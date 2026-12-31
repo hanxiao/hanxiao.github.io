@@ -1,5 +1,42 @@
+# hanxiao.io robots.txt
+
 User-agent: *
 Allow: /
 
+# AI search, answer and training crawlers (all allowed)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
 # Profile for AI agents: https://hanxiao.io/llms.txt
+# Full profile: https://hanxiao.io/llms-full.txt
 Sitemap: https://hanxiao.io/sitemap.xml
