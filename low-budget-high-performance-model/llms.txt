@@ -2,7 +2,7 @@
 
 > GCP GPU Pareto frontier and verified serving recipes across LLM, Image, Video, Audio, and Jina AI.
 
-208 verified serving recipes (118 LLM, 25 Image, 10 Video, 23 Audio, 32 Jina AI) across 8 GCP GPU tiers in us-central1. Lowest rates use Spot where available, Flex-Start or on-demand otherwise, and the Cloud Run active rate for serverless. Measurements: 2026-12-01, 2026-12-02, 2026-12-05, 2026-12-09, 2026-12-18, 2026-12-27, 2026-12-29.
+215 verified serving recipes (125 LLM, 25 Image, 10 Video, 23 Audio, 32 Jina AI) across 8 GCP GPU tiers in us-central1. Lowest rates use Spot where available, Flex-Start or on-demand otherwise, and the Cloud Run active rate for serverless. Measurements: 2026-12-01, 2026-12-02, 2026-12-05, 2026-12-09, 2026-12-18, 2026-12-27, 2026-12-29, 2027-01-01.
 
 ## Connect
 
